@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PlayerHost | BrutalForge v0.4.0</title>
+  <title>PlayerHost | BrutalForge v0.6.0</title>
   <meta name="description" content="Owns a standalone player's window, platform sessions and editor connection.">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Player.PlayerHost.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -44,8 +44,8 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">Script Reference</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#ns-BrutalForge-Runtime-Player">BrutalForge.Runtime.Player</a></nav>
       <h1>PlayerHost</h1><p class="lead">Owns a standalone player's window, platform sessions and editor connection.</p><p class="meta">Sealed class in <a href="index.html#ns-BrutalForge-Runtime-Player">BrutalForge.Runtime.Player</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Sealed class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Player">BrutalForge.Runtime.Player</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li><li><b>Implements:</b> <code>IDisposable</code></li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">sealed</span> <span class="kw">class</span> PlayerHost : IDisposable</code></pre><h2 id="remarks">Remarks</h2><div class="remarks"><p>Dispose scene services and graphics resources before disposing their host.</p></div><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Dispose"><td class="name"><a href="#Dispose">Dispose</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Dispose();</code></pre><p class="docsummary">Releases the window and connection, terminates GLFW and ends platform sessions.</p></td></tr><tr id="Open"><td class="name"><a href="#Open">Open</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> PlayerHost Open(<span class="kw">string</span> projectPath, <span class="kw">string</span>[] args, <span class="kw">bool</span> showStartup = <span class="kw">true</span>, Action beforeStartupSplash = <span class="kw">null</span>, Func startupWork = <span class="kw">null</span>, Action startupTrace = <span class="kw">null</span>);</code></pre><p class="docsummary">Creates a player host, returning null when platform restart or startup cancellation ends the launch.</p><p class="docparam"><code>@projectPath</code> The game project file used as the startup configuration fallback.</p><p class="docparam"><code>@args</code> Player command line, including optional editor connection arguments.</p><p class="docparam"><code>@showStartup</code> Whether to play the configured startup sequence.</p><p class="docparam"><code>@startupWork</code> Optional initialization performed alongside host and startup-sequence setup.</p><p class="docparam"><code>@startupTrace</code> Optional timings for player-host startup phases.</p></td></tr><tr id="PollEvents"><td class="name"><a href="#PollEvents">PollEvents</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> PollEvents();</code></pre><p class="docsummary">Updates platform integration, polls local events, and applies forwarded Game-view sizing.</p></td></tr><tr id="Present"><td class="name"><a href="#Present">Present</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Present();</code></pre><p class="docsummary">Presents a drawable framebuffer and notifies an attached editor.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#remarks">Remarks</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

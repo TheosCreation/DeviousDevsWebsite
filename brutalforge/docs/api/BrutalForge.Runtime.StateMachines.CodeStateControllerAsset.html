@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CodeStateControllerAsset | BrutalForge v0.4.0</title>
+  <title>CodeStateControllerAsset | BrutalForge v0.6.0</title>
   <meta name="description" content="A shared controller definition; reading it creates fresh state instances for each actor.">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.StateMachines.CodeStateControllerAsset.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -44,8 +44,8 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">Script Reference</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#ns-BrutalForge-Runtime-StateMachines">BrutalForge.Runtime.StateMachines</a></nav>
       <h1>CodeStateControllerAsset</h1><p class="lead">A shared controller definition; reading it creates fresh state instances for each actor.</p><p class="meta">Static class in <a href="index.html#ns-BrutalForge-Runtime-StateMachines">BrutalForge.Runtime.StateMachines</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Static class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-StateMachines">BrutalForge.Runtime.StateMachines</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">class</span> CodeStateControllerAsset</code></pre><h2 id="fields">Fields</h2><table class="members"><thead><tr><th>Field</th><th>Description</th></tr></thead><tbody><tr id="AssetType"><td class="name"><a href="#AssetType">AssetType</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">const</span> <span class="kw">string</span> AssetType = "Engine.StateController";</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="RootName"><td class="name"><a href="#RootName">RootName</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">const</span> <span class="kw">string</span> RootName = "state-controller";</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Apply"><td class="name"><a href="#Apply">Apply</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">void</span> Apply(ICodeStateController controller, GameAssetCatalog assets, <span class="kw">string</span> reference);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Create"><td class="name"><a href="#Create">Create</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> AssetNode Create(<span class="kw">string</span> id, <span class="kw">string</span> name, ICodeStateController controller);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="ExpandStateReferences"><td class="name"><a href="#ExpandStateReferences">ExpandStateReferences</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> AssetNode ExpandStateReferences(AssetNode document, GameAssetCatalog assets);</code></pre><p class="docsummary">Resolves reusable code-state definitions without modifying the controller source document.</p></td></tr><tr id="IsAsset"><td class="name"><a href="#IsAsset">IsAsset</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">bool</span> IsAsset(AssetNode xml);</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#fields">Fields</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CollisionHulls | BrutalForge v0.4.0</title>
+  <title>CollisionHulls | BrutalForge v0.6.0</title>
   <meta name="description" content="Convex hulls (MIConvexHull) and approximate convex decomposition (CoACD.NET) for collision shapes. Used by mesh colliders' MeshColliderShape modes and by…">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Physics.CollisionHulls.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -50,8 +50,8 @@
             low values follow small dents closely, high values merge more. Falls back to one convex hull when CoACD fails.
             </p></td></tr><tr id="Convex"><td class="name"><a href="#Convex">Convex</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> CollisionHull Convex(IEnumerable points);</code></pre><p class="docsummary">The convex hull of <code>points</code>, or null when they are flat or too few.</p></td></tr><tr id="ShapeOf"><td class="name"><a href="#ShapeOf">ShapeOf</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> MeshColliderShape ShapeOf(<span class="kw">string</span> shape, <span class="kw">bool</span>? legacyConvex);</code></pre><p class="docsummary">Reads a mesh collider's shape mode, honoring the legacy <code>convex</code> flag.</p></td></tr><tr id="Triangles"><td class="name"><a href="#Triangles">Triangles</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> IEnumerable Triangles(MeshColliderShape shape, IReadOnlyList vertices, IReadOnlyList indices, <span class="kw">float</span> concavity = 0.05);</code></pre><p class="docsummary">Collision triangles for <code>shape</code> built from an indexed source mesh.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

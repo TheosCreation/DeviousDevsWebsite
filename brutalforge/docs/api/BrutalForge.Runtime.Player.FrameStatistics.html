@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FrameStatistics | BrutalForge v0.4.0</title>
+  <title>FrameStatistics | BrutalForge v0.6.0</title>
   <meta name="description" content="Measures frame timing and process memory without coupling the player to a renderer.">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Player.FrameStatistics.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -44,8 +44,8 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">Script Reference</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#ns-BrutalForge-Runtime-Player">BrutalForge.Runtime.Player</a></nav>
       <h1>FrameStatistics</h1><p class="lead">Measures frame timing and process memory without coupling the player to a renderer.</p><p class="meta">Sealed class in <a href="index.html#ns-BrutalForge-Runtime-Player">BrutalForge.Runtime.Player</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Sealed class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Player">BrutalForge.Runtime.Player</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">sealed</span> <span class="kw">class</span> FrameStatistics</code></pre><h2 id="fields">Fields</h2><table class="members"><thead><tr><th>Field</th><th>Description</th></tr></thead><tbody><tr id="FramePhaseCount"><td class="name"><a href="#FramePhaseCount">FramePhaseCount</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">const</span> <span class="kw">int</span> FramePhaseCount = 5;</code></pre><p class="docsummary">The frame phases <a class="docLink" href="BrutalForge.Runtime.Player.FrameStatistics.html#EndPhase">EndPhase</a> times: input and update, fixed steps, after the steps, render, frame end.</p></td></tr></tbody></table><h2 id="constructors">Constructors</h2><table class="members"><thead><tr><th>Constructor</th><th>Description</th></tr></thead><tbody><tr id="-ctor"><td class="name"><a href="#-ctor">FrameStatistics</a></td><td><pre class="sig small"><code><span class="kw">public</span> FrameStatistics();</code></pre><p class="docsummary">Creates statistics using monotonic timestamps and current-thread allocation measurements.</p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="BeginFrame"><td class="name"><a href="#BeginFrame">BeginFrame</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">double</span> BeginFrame();</code></pre><p class="docsummary">Starts a frame and returns its clamped variable-update interval in seconds.</p></td></tr><tr id="CountStep"><td class="name"><a href="#CountStep">CountStep</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> CountStep();</code></pre><p class="docsummary">Counts one fixed simulation step in this frame.</p></td></tr><tr id="EndFrame"><td class="name"><a href="#EndFrame">EndFrame</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> EndFrame();</code></pre><p class="docsummary">Records completed-frame CPU and allocation costs and publishes rolling measurements.</p></td></tr><tr id="EndPhase"><td class="name"><a href="#EndPhase">EndPhase</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> EndPhase(<span class="kw">int</span> phase);</code></pre><p class="docsummary">Ends frame phase <code>phase</code>, which ran since the previous phase ended (or the frame began).</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#fields">Fields</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

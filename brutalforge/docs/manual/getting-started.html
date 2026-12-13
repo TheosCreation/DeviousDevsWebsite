@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Getting started | BrutalForge v0.4.0</title>
+  <title>Getting started | BrutalForge v0.6.0</title>
   <meta name="description" content="Download the Windows x64 installer or portable editor ZIP from GitHub Releases.">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="manual">
   <meta name="bf-page" content="manual/getting-started.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html" aria-current="page">User Manual</a>
         <a href="../api/index.html">Script Reference</a>
@@ -44,13 +44,14 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">User Manual</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#introduction">Introduction</a></nav>
       <h1 id="getting-started">Getting started</h1><p>Download the Windows x64 installer or portable editor ZIP from
 <a href="https://github.com/TheosCreation/BrutalForge/releases">GitHub Releases</a>. The
-<a href="https://github.com/TheosCreation/BrutalForge/blob/v0.4.0/tools/EngineRelease.README.md">release quickstart</a> covers project creation with the .NET 10 SDK.
+<a href="https://github.com/TheosCreation/BrutalForge/blob/v0.6.0/tools/EngineRelease.README.md">release quickstart</a> covers project creation with the .NET 10 SDK.
 Download the separate source ZIP to develop the engine itself.</p>
 <p>To prepare a release, run <code>pwsh -File tools/Build-EngineRelease.ps1 -Version 0.1.0</code> from a Windows
 checkout with the C++ build tools below. Build the installer with
 <code>pwsh -File tools/Build-EditorInstaller.ps1 -Archive .build/EngineRelease/BrutalForge-0.1.0-win-x64.zip</code>.
-Push a version tag such as <code>v0.1.0</code> to build the installer, ZIPs, and checksums and attach them to a draft named after the tag.
-Use <strong>Draft engine release</strong> in GitHub Actions to run it manually for an existing tag.</p>
+Push a version tag such as <code>v0.1.0</code> to build the installer, ZIPs, and checksums and publish them as the latest GitHub release
+(tags with a suffix such as <code>v0.2.0-preview.1</code> publish as prereleases). The same tag publishes the documentation.
+Use <strong>Engine release</strong> in GitHub Actions to run it manually for an existing tag; it replaces the assets and publishes a draft.</p>
 <h2 id="1-requirements">1. Requirements</h2>
 <ul>
 <li>Windows 10/11 x64. The editor is Windows-only; games also build for Linux x64.</li>
@@ -102,8 +103,8 @@ into place. Keep your games in a repository of their own (it can be private):</p
 <code>../../../Engine/BrutalForge.Runtime/BrutalForge.Runtime.csproj</code> from <code>Games/MyGame/Game</code>.</p>
 <nav class="pager"><a class="prev" href="highlights.html"><span>Previous</span>Highlights</a><a class="next" href="repository-layout.html"><span>Next</span>Repository layout</a></nav>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#1-requirements">1. Requirements</a></li><li class="l2"><a href="#2-clone-and-run-setupbat">2. Clone and run Setup.bat</a></li><li class="l2"><a href="#3-open-brutalforgeslnx-in-rider">3. Open BrutalForge.slnx in Rider</a></li><li class="l2"><a href="#solutions-and-repositories">Solutions and repositories</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

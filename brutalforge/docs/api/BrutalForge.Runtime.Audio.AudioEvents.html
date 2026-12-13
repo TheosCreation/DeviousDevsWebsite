@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AudioEvents | BrutalForge v0.4.0</title>
+  <title>AudioEvents | BrutalForge v0.6.0</title>
   <meta name="description" content="Scene audio service: queued one-shot events and authored loop definitions, consumed by the audio backend each frame. Scripts reach it as…">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Audio.AudioEvents.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -54,8 +54,8 @@
             zero removes the loop; volume and pitch are clamped to valid ranges. The backend applies loop changes next frame.
             </p></td></tr><tr id="SetPositionalLoop"><td class="name"><a href="#SetPositionalLoop">SetPositionalLoop</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> SetPositionalLoop(<span class="kw">string</span> key, <span class="kw">string</span> path, float3 position, <span class="kw">float</span> volume, <span class="kw">float</span> pitch = 1, <span class="kw">float</span> maxDistance = 60, Curve falloff = <span class="kw">null</span>);</code></pre><p class="docsummary">Defines a positional loop, retaining the same ownership and stop semantics as SetLoop.</p></td></tr><tr id="TryDequeue"><td class="name"><a href="#TryDequeue">TryDequeue</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> TryDequeue(<span class="kw">out</span> AudioEvent sound);</code></pre><p class="docsummary">Dequeues the next pending event, consumed by the scene's audio backend.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

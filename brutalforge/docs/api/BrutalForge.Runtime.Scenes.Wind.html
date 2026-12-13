@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wind | BrutalForge v0.4.0</title>
+  <title>Wind | BrutalForge v0.6.0</title>
   <meta name="description" content="The level's wind: surfaces whose material uses the Native/Foliage shader (grass, leaves, hanging plants) sway with it in the world shader, in rolling…">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Scenes.Wind.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -50,8 +50,8 @@
             component stills the wind. The renderer reads it every frame, so edits show at once in the Scene view and in play.
             </p><p class="meta">Sealed class in <a href="index.html#ns-BrutalForge-Runtime-Scenes">BrutalForge.Runtime.Scenes</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Sealed class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Scenes">BrutalForge.Runtime.Scenes</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li><li><b>Inherits from:</b> <a href="BrutalForge.Runtime.Scenes.SceneBehaviour.html">SceneBehaviour</a></li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">sealed</span> <span class="kw">class</span> Wind : SceneBehaviour</code></pre><h2 id="fields">Fields</h2><table class="members"><thead><tr><th>Field</th><th>Description</th></tr></thead><tbody><tr id="Direction"><td class="name"><a href="#Direction">Direction</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> Direction;</code></pre><p class="docsummary">Compass direction the wind blows towards, in degrees around the up axis (0 = +Z, 90 = +X).</p></td></tr><tr id="Flutter"><td class="name"><a href="#Flutter">Flutter</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> Flutter;</code></pre><p class="docsummary">Quick per-blade trembling on top of the gusts, as a fraction of <a class="docLink" href="BrutalForge.Runtime.Scenes.Wind.html#Strength">Strength</a>.</p></td></tr><tr id="GustSize"><td class="name"><a href="#GustSize">GustSize</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> GustSize;</code></pre><p class="docsummary">Distance between gust fronts, in metres; shorter makes patchier, busier waves.</p></td></tr><tr id="Speed"><td class="name"><a href="#Speed">Speed</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> Speed;</code></pre><p class="docsummary">How fast gusts travel across the level, in metres per second.</p></td></tr><tr id="Strength"><td class="name"><a href="#Strength">Strength</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> Strength;</code></pre><p class="docsummary">How far a fully swaying tip bends in the strongest gust, in metres.</p></td></tr></tbody></table><h2 id="constructors">Constructors</h2><table class="members"><thead><tr><th>Constructor</th><th>Description</th></tr></thead><tbody><tr id="-ctor"><td class="name"><a href="#-ctor">Wind</a></td><td><pre class="sig small"><code><span class="kw">public</span> Wind();</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#fields">Fields</a></li><li class="l2"><a href="#constructors">Constructors</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

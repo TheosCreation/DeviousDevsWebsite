@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AutomationServer | BrutalForge v0.4.0</title>
+  <title>AutomationServer | BrutalForge v0.6.0</title>
   <meta name="description" content="The automation transport: a loopback-only TCP listener that takes one JSON command per line and writes one JSON reply per line. Commands are queued for…">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Automation.AutomationServer.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -47,8 +47,8 @@
             per line. Commands are queued for the frame loop (<a class="docLink" href="BrutalForge.Runtime.Automation.AutomationDriver.html">AutomationDriver</a>); replies may be written from any thread.
             </p><p class="meta">Sealed class in <a href="index.html#ns-BrutalForge-Runtime-Automation">BrutalForge.Runtime.Automation</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Sealed class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Automation">BrutalForge.Runtime.Automation</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li><li><b>Implements:</b> <code>IDisposable</code></li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">sealed</span> <span class="kw">class</span> AutomationServer : IDisposable</code></pre><h2 id="remarks">Remarks</h2><div class="remarks"><p>Only processes on this machine can connect. Enable it only for recording or testing (see AUTOMATION.md).</p></div><h2 id="constructors">Constructors</h2><table class="members"><thead><tr><th>Constructor</th><th>Description</th></tr></thead><tbody><tr id="-ctor"><td class="name"><a href="#-ctor">AutomationServer</a></td><td><pre class="sig small"><code><span class="kw">public</span> AutomationServer(<span class="kw">int</span> port);</code></pre><p class="docsummary">Listens on 127.0.0.1 at <code>port</code> (0 picks a free port; read <a class="docLink" href="BrutalForge.Runtime.Automation.AutomationServer.html#Port">Port</a>).</p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Dispose"><td class="name"><a href="#Dispose">Dispose</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Dispose();</code></pre><p class="docsummary">Stops listening and closes every connection.</p></td></tr><tr id="TryTake"><td class="name"><a href="#TryTake">TryTake</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> TryTake(<span class="kw">out</span> AutomationServerClient client, <span class="kw">out</span> <span class="kw">string</span> line);</code></pre><p class="docsummary">Takes the next received command line, in arrival order.</p></td></tr><tr id="TryTakeClosed"><td class="name"><a href="#TryTakeClosed">TryTakeClosed</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> TryTakeClosed(<span class="kw">out</span> AutomationServerClient client);</code></pre><p class="docsummary">Takes a client whose connection has closed, so its pending work can be dropped.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#remarks">Remarks</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

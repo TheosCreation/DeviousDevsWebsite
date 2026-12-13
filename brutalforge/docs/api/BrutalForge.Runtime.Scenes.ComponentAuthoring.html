@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ComponentAuthoring | BrutalForge v0.4.0</title>
+  <title>ComponentAuthoring | BrutalForge v0.6.0</title>
   <meta name="description" content="Shared schema and loader for public editable members of registered scene behaviours.">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Scenes.ComponentAuthoring.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -45,8 +45,8 @@
       <h1>ComponentAuthoring</h1><p class="lead">Shared schema and loader for public editable members of registered scene behaviours.</p><p class="meta">Static class in <a href="index.html#ns-BrutalForge-Runtime-Scenes">BrutalForge.Runtime.Scenes</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Static class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Scenes">BrutalForge.Runtime.Scenes</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">class</span> ComponentAuthoring</code></pre><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Apply"><td class="name"><a href="#Apply">Apply</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">void</span> Apply(<span class="kw">object</span> behaviour, AssetNode component, Func resolve);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Document"><td class="name"><a href="#Document">Document</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> AssetNode Document(<span class="kw">string</span> rootName, <span class="kw">string</span> typeName, <span class="kw">object</span> instance, Type implementation, <span class="kw">bool</span> strictReferences = <span class="kw">false</span>);</code></pre><p class="docsummary">Builds an authored document root whose members are written from an optional live instance,
             using the one field encoding shared by scene components and persisted assets.</p></td></tr><tr id="IsInlineSettingsType"><td class="name"><a href="#IsInlineSettingsType">IsInlineSettingsType</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">bool</span> IsInlineSettingsType(Type type);</code></pre><p class="docsummary">Whether a class represents inline authored settings rather than a scene object reference.</p></td></tr><tr id="Template"><td class="name"><a href="#Template">Template</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> AssetNode Template(<span class="kw">string</span> componentType, Type implementation);</code></pre><p class="docsummary">Builds a component authoring template from a fresh prototype instance.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

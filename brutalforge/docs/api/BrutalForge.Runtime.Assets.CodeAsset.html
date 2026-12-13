@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CodeAsset | BrutalForge v0.4.0</title>
+  <title>CodeAsset | BrutalForge v0.6.0</title>
   <meta name="description" content="A data asset whose editable fields and defaults are declared in C#.">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Assets.CodeAsset.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -45,8 +45,8 @@
       <h1>CodeAsset</h1><p class="lead">A data asset whose editable fields and defaults are declared in C#.</p><p class="meta">Abstract class in <a href="index.html#ns-BrutalForge-Runtime-Assets">BrutalForge.Runtime.Assets</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Abstract class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Assets">BrutalForge.Runtime.Assets</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li><li><b>Inherits from:</b> <a href="BrutalForge.Runtime.Assets.AssetObject.html">AssetObject</a></li><li><b>Derived types:</b> <a href="BrutalForge.Runtime.Assets.Sprite.html">Sprite</a>, <a href="BrutalForge.Runtime.Audio.MusicTrack.html">MusicTrack</a>, <a href="BrutalForge.Runtime.Rendering.RenderPipelineAsset.html">RenderPipelineAsset</a>, <a href="BrutalForge.Runtime.Rendering.ShadingModelAsset.html">ShadingModelAsset</a></li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">abstract</span> <span class="kw">class</span> CodeAsset : AssetObject</code></pre><h2 id="constructors">Constructors</h2><table class="members"><thead><tr><th>Constructor</th><th>Description</th></tr></thead><tbody><tr id="-ctor"><td class="name"><a href="#-ctor">CodeAsset</a></td><td><pre class="sig small"><code><span class="kw">protected</span> CodeAsset();</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Implementation"><td class="name"><a href="#Implementation">Implementation</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> Type Implementation(<span class="kw">string</span> name);</code></pre><p class="docsummary">Resolves a document type name to its unique C# implementation: namespace-qualified names first, legacy simple names second.</p></td></tr><tr id="Read"><td class="name"><a href="#Read">Read&lt;T&gt;</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> T Read&lt;T&gt;(AssetNode document) <span class="kw">where</span> T : <span class="kw">new</span>();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="ReadResolved"><td class="name"><a href="#ReadResolved">ReadResolved&lt;T&gt;</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> T ReadResolved&lt;T&gt;(AssetNode document, GameAssetCatalog assets) <span class="kw">where</span> T : <span class="kw">new</span>();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Settings"><td class="name"><a href="#Settings">Settings</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> IReadOnlyList Settings(Type type);</code></pre><p class="docsummary">Authored settings members in asset order (properties before fields, derived declarations first), sharing <a class="docLink" href="BrutalForge.Runtime.Scenes.AuthoringMembers.html">AuthoringMembers</a> rules.</p></td></tr><tr id="ToDocument"><td class="name"><a href="#ToDocument">ToDocument</a></td><td><pre class="sig small"><code><span class="kw">public</span> AssetNode ToDocument();</code></pre><p class="docsummary">The persisted asset document, using the field encoding shared with scene components.
             The root type is the implementation's namespace-qualified name.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

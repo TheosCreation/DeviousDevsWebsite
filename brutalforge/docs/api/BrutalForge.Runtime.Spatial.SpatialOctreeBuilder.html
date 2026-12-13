@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpatialOctreeBuilder | BrutalForge v0.4.0</title>
+  <title>SpatialOctreeBuilder | BrutalForge v0.6.0</title>
   <meta name="description" content="Builds a SpatialOctree from triangles (triangle/box SAT, so slopes do not fill their bounding boxes).">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Spatial.SpatialOctreeBuilder.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -44,8 +44,8 @@
       <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">Script Reference</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#ns-BrutalForge-Runtime-Spatial">BrutalForge.Runtime.Spatial</a></nav>
       <h1>SpatialOctreeBuilder</h1><p class="lead">Builds a <a class="docLink" href="BrutalForge.Runtime.Spatial.SpatialOctree.html">SpatialOctree</a> from triangles (triangle/box SAT, so slopes do not fill their bounding boxes).</p><p class="meta">Static class in <a href="index.html#ns-BrutalForge-Runtime-Spatial">BrutalForge.Runtime.Spatial</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Static class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Spatial">BrutalForge.Runtime.Spatial</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">class</span> SpatialOctreeBuilder</code></pre><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Bake"><td class="name"><a href="#Bake">Bake</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">void</span> Bake(float3 min, float3 max, IEnumerable collisionTriangles, <span class="kw">string</span> path, <span class="kw">float</span> minimumCell = 4, <span class="kw">int</span> maximumNodes = 150000, <span class="kw">bool</span> reverseZCoordinates = <span class="kw">false</span>, <span class="kw">float</span> boundsPadding = 8);</code></pre><p class="docsummary">Builds and saves an octree (the .ocv format), optionally storing Z reversed.</p></td></tr><tr id="Build"><td class="name"><a href="#Build">Build</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> SpatialOctree Build(float3 min, float3 max, IEnumerable collisionTriangles, <span class="kw">float</span> minimumCell = 4, <span class="kw">int</span> maximumNodes = 150000, <span class="kw">float</span> boundsPadding = 8);</code></pre><p class="docsummary">Subdivides the bounds (padded, as a cube) wherever triangles intersect, down to <code>minimumCell</code>, and links free leaves.</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>

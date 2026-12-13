@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GraphicsAutoTune | BrutalForge v0.4.0</title>
+  <title>GraphicsAutoTune | BrutalForge v0.6.0</title>
   <meta name="description" content="Finds the best-looking graphics settings that still render at the display's refresh rate, by measuring the GPU while the game plays. A game starts it on a…">
   <meta name="bf-root" content="../">
-  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-version" content="v0.6.0">
   <meta name="bf-area" content="api">
   <meta name="bf-page" content="api/BrutalForge.Runtime.Rendering.GraphicsAutoTune.html">
   <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
@@ -25,7 +25,7 @@
     </div>
     <div class="bar2">
       <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
-      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.6.0">v0.6.0</option></select></label>
       <nav class="areas" aria-label="Documentation">
         <a href="../manual/index.html">User Manual</a>
         <a href="../api/index.html" aria-current="page">Script Reference</a>
@@ -56,8 +56,8 @@
             while it does not. Each step settles for a moment (new shaders compile, render targets resize), then takes the median GPU
             time over a few seconds. When nothing fits the refresh rate it settles for the best preset that holds 60 frames a second.</p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="Cancel"><td class="name"><a href="#Cancel">Cancel</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Cancel();</code></pre><p class="docsummary">Stops a tune and keeps the renderer's current settings (the player chose their own).</p></td></tr><tr id="Sample"><td class="name"><a href="#Sample">Sample</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Sample(<span class="kw">float</span> gpuMilliseconds, <span class="kw">float</span> frameMilliseconds, <span class="kw">double</span> frameSeconds);</code></pre><p class="docsummary">Feeds one frame: its GPU time (NaN when the driver cannot measure it) and its whole duration, in milliseconds.</p></td></tr><tr id="Start"><td class="name"><a href="#Start">Start</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Start(<span class="kw">float</span> targetHertz = 0);</code></pre><p class="docsummary">Starts tuning for <code>targetHertz</code> (by default the display's <a class="docLink" href="BrutalForge.Runtime.Rendering.DisplayRefreshRate.html#Hertz">Hertz</a>).</p></td></tr></tbody></table>
       <footer class="foot">
-        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
-        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+        <p>BrutalForge v0.6.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.6.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
       </footer>
     </main>
     <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#remarks">Remarks</a></li><li class="l2"><a href="#fields">Fields</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>
