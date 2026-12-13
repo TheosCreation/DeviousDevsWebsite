@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SceneMeshBuffer | BrutalForge v0.2.0</title>
+  <meta name="description" content="Scene Mesh Buffer.">
+  <meta name="bf-root" content="../">
+  <meta name="bf-version" content="v0.2.0">
+  <meta name="bf-area" content="api">
+  <meta name="bf-page" content="api/BrutalForge.Runtime.Rendering.SceneMeshBuffer.html">
+  <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="bar1">
+      <a class="brand" href="../index.html"><img src="../assets/brutalforge-icon.png" alt="" width="30" height="30"><span class="brand-name">BrutalForge</span><span class="brand-sub">Documentation</span></a>
+      <button class="search-btn" type="button" data-search aria-label="Search the documentation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+      <a class="icon-link" href="https://github.com/TheosCreation/BrutalForge" title="BrutalForge on GitHub" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span class="sr">GitHub</span></a>
+    </div>
+    <div class="bar2">
+      <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.2.0">v0.2.0</option></select></label>
+      <nav class="areas" aria-label="Documentation">
+        <a href="../manual/index.html">User Manual</a>
+        <a href="../api/index.html" aria-current="page">Script Reference</a>
+        <a class="ext" href="https://learn.microsoft.com/dotnet/csharp/" rel="noopener">Learn C#</a>
+        <a class="ext" href="https://learnopengl.com/" rel="noopener">Shaders (GLSL)</a>
+      </nav>
+    </div>
+  </header>
+  <div id="bf-old" class="old-banner" hidden></div>
+  <div class="layout">
+    <aside class="side" id="bf-side">
+      <input id="bf-filter" type="search" placeholder="Filter by title" aria-label="Filter the navigation">
+      <nav id="bf-tree" aria-label="Pages"><a href="../manual/index.html">User Manual</a><br><a href="../api/index.html">Script Reference</a></nav>
+    </aside>
+    <main id="main" class="content">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">Script Reference</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#ns-BrutalForge-Runtime-Rendering">BrutalForge.Runtime.Rendering</a></nav>
+      <h1>SceneMeshBuffer</h1><p class="lead">Scene Mesh Buffer.</p><p class="meta">Class in <a href="index.html#ns-BrutalForge-Runtime-Rendering">BrutalForge.Runtime.Rendering</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Rendering">BrutalForge.Runtime.Rendering</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li><li><b>Implements:</b> <code>IDisposable</code></li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">class</span> SceneMeshBuffer : IDisposable</code></pre><h2 id="fields">Fields</h2><table class="members"><thead><tr><th>Field</th><th>Description</th></tr></thead><tbody><tr id="Clockwise"><td class="name"><a href="#Clockwise">Clockwise</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> Clockwise;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="OutlineNormalLocation"><td class="name"><a href="#OutlineNormalLocation">OutlineNormalLocation</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">const</span> <span class="kw">uint</span> OutlineNormalLocation = 14;</code></pre><p class="docsummary">Vertex attribute holding averaged normals for outline extrusion (unused by the world shader).</p></td></tr><tr id="buffer"><td class="name"><a href="#buffer">buffer</a></td><td><pre class="sig small"><code><span class="kw">protected</span> GlBuffer buffer;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="count"><td class="name"><a href="#count">count</a></td><td><pre class="sig small"><code><span class="kw">protected</span> <span class="kw">int</span> count;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="indexBuffer"><td class="name"><a href="#indexBuffer">indexBuffer</a></td><td><pre class="sig small"><code><span class="kw">protected</span> GlBuffer indexBuffer;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="vao"><td class="name"><a href="#vao">vao</a></td><td><pre class="sig small"><code><span class="kw">protected</span> GlVertexArray vao;</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table><h2 id="constructors">Constructors</h2><table class="members"><thead><tr><th>Constructor</th><th>Description</th></tr></thead><tbody><tr id="-ctor"><td class="name"><a href="#-ctor">SceneMeshBuffer</a></td><td><pre class="sig small"><code><span class="kw">public</span> SceneMeshBuffer(SceneVertex[] vertices, <span class="kw">bool</span> reorderTriangles = <span class="kw">true</span>);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr><td class="name"><a href="#-ctor">SceneMeshBuffer</a></td><td><pre class="sig small"><code><span class="kw">public</span> SceneMeshBuffer(SceneVertex[] vertices, <span class="kw">uint</span>[] indices, SurfaceChunk[] chunks);</code></pre><p class="docsummary">
+            Uploads a chunked surface as authored (no welding or reordering, so editors can replace vertex ranges in place).
+            Call <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#SelectChunks">SelectChunks</a> before each view; <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#Draw">Draw</a> then issues one draw per visible chunk.
+            </p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="AverageByGroup"><td class="name"><a href="#AverageByGroup">AverageByGroup</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">void</span> AverageByGroup(ReadOnlySpan groups, <span class="kw">int</span> groupCount, ReadOnlySpan normals, Span result);</code></pre><p class="docsummary">Writes to <code>result</code> each vertex's normal averaged over its group (may alias <code>normals</code>).
+            Vertices whose group sums to nothing keep their own normal.</p></td></tr><tr id="AveragedNormals"><td class="name"><a href="#AveragedNormals">AveragedNormals</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> float3[] AveragedNormals(ReadOnlySpan vertices);</code></pre><p class="docsummary">Each vertex's normal averaged with every vertex at the same position (to 0.1 mm).</p></td></tr><tr id="BindOutlineNormals"><td class="name"><a href="#BindOutlineNormals">BindOutlineNormals</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> BindOutlineNormals();</code></pre><p class="docsummary">
+            Binds normals averaged over coincident vertices at <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#OutlineNormalLocation">OutlineNormalLocation</a>, built on first use from the
+            uploaded vertices. Hard edges split vertices, so extruding along their own normals opens gaps at corners; the
+            averaged normals keep an extruded outline hull closed. False for chunked or posed buffers (see
+            <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#UploadOutlineNormals">UploadOutlineNormals</a> and <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#UseOutlineNormals">UseOutlineNormals</a> for those).
+            </p></td></tr><tr id="CoincidentGroups"><td class="name"><a href="#CoincidentGroups">CoincidentGroups</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">int</span>[] CoincidentGroups(ReadOnlySpan positions, <span class="kw">out</span> <span class="kw">int</span> groupCount);</code></pre><p class="docsummary">A group index per vertex; vertices at the same position (to 0.1 mm) share one.</p></td></tr><tr id="Dispose"><td class="name"><a href="#Dispose">Dispose</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Dispose();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Draw"><td class="name"><a href="#Draw">Draw</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">virtual</span> <span class="kw">void</span> Draw();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="IsOutlineShell"><td class="name"><a href="#IsOutlineShell">IsOutlineShell</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> IsOutlineShell(ReadOnlySpan posed);</code></pre><p class="docsummary">
+            Whether this mesh is inside out (its faces mostly point towards its centre: rooms, sky boxes, meshes imported with
+            mirrored winding). Seen from outside, its near side would count as facing away and its outline hull would cover it,
+            so outlines use its normals reversed. Found once, from <code>posed</code> (input order, three vertices per triangle) when given, else
+            from the uploaded vertices and indices; unknown (false) for posed buffers until vertices or
+            <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#SetOutlineShell">SetOutlineShell</a> are supplied.
+            </p></td></tr><tr id="IsShell"><td class="name"><a href="#IsShell">IsShell</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">bool</span> IsShell(ReadOnlySpan positions, ReadOnlySpan normals, ReadOnlySpan indices);</code></pre><p class="docsummary">
+            True when more than 60% of the surface area (by triangle) has normals pointing towards the centre of the bounds.
+            Closed solids point almost all outward, and open tubes about half; rooms and inside-out meshes point inward.
+            <code>indices</code> null: consecutive vertex triples.
+            </p></td></tr><tr id="SelectChunks"><td class="name"><a href="#SelectChunks">SelectChunks</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> SelectChunks(ChunkLodView view, ViewFrustum? frustum, float4x4 pose);</code></pre><p class="docsummary">Chooses the chunks and detail levels the next <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#Draw">Draw</a> uses.</p></td></tr><tr id="SetOutlineShell"><td class="name"><a href="#SetOutlineShell">SetOutlineShell</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> SetOutlineShell(<span class="kw">bool</span> shell);</code></pre><p class="docsummary">Records <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#IsOutlineShell">IsOutlineShell</a> worked out elsewhere (e.g. from a skinned part's rest vertices).</p></td></tr><tr id="UpdateChunkIndices"><td class="name"><a href="#UpdateChunkIndices">UpdateChunkIndices</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdateChunkIndices(<span class="kw">int</span> first, <span class="kw">int</span> length);</code></pre><p class="docsummary">
+            Re-uploads indices <code>first</code>..+<code>length</code> of a chunked buffer whose chunks are not grids,
+            after the caller rewrote them (and their chunks' index counts) in the surface arrays this buffer was built from.
+            </p></td></tr><tr id="UpdateChunkVertices"><td class="name"><a href="#UpdateChunkVertices">UpdateChunkVertices</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdateChunkVertices(SceneVertex[] vertices, <span class="kw">int</span> first, <span class="kw">int</span> length);</code></pre><p class="docsummary">Replaces vertices <code>first</code>..+<code>length</code> of a chunked buffer from the full
+            <code>vertices</code> array, and refreshes the bounds and detail errors of the chunks they belong to.</p></td></tr><tr id="UpdatePose"><td class="name"><a href="#UpdatePose">UpdatePose</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdatePose(SceneVertex[] vertices);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="UpdatePoseRange"><td class="name"><a href="#UpdatePoseRange">UpdatePoseRange</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdatePoseRange(ReadOnlySpan vertices, <span class="kw">int</span> offset);</code></pre><p class="docsummary">Replaces input vertices <code>offset</code>.. in place after a full <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#UpdatePose">UpdatePose</a>,
+            uploading only that slice (e.g. the part of a terrain under a sculpt brush).</p></td></tr><tr id="UploadOutlineNormals"><td class="name"><a href="#UploadOutlineNormals">UploadOutlineNormals</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> UploadOutlineNormals(ReadOnlySpan posed);</code></pre><p class="docsummary">
+            For a posed buffer (after <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#UpdatePose">UpdatePose</a>), averages <code>posed</code>'s normals over vertices that
+            share a position and binds them at <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneMeshBuffer.html#OutlineNormalLocation">OutlineNormalLocation</a>. Which vertices coincide is found once.
+            </p></td></tr><tr id="UseOutlineNormals"><td class="name"><a href="#UseOutlineNormals">UseOutlineNormals</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UseOutlineNormals(GlBuffer source, <span class="kw">int</span> stride, <span class="kw">int</span> offset);</code></pre><p class="docsummary">Reads outline normals from another buffer (e.g. GPU-skinned averaged normals), at <code>offset</code>
+            bytes into each <code>stride</code>-byte vertex.</p></td></tr></tbody></table>
+      <footer class="foot">
+        <p>BrutalForge v0.2.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.2.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+      </footer>
+    </main>
+    <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#fields">Fields</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>
+  </div>
+  <dialog id="bf-search" aria-label="Search">
+    <form method="dialog" class="search-form">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="bf-query" type="search" autocomplete="off" spellcheck="false" placeholder="Search types, members and manual pages" aria-label="Search">
+      <button type="submit" class="search-close" aria-label="Close search">Esc</button>
+    </form>
+    <ul id="bf-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>&uarr;</kbd><kbd>&darr;</kbd> to move, <kbd>Enter</kbd> to open</p>
+  </dialog>
+  <script src="../assets/docs-data.js"></script>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

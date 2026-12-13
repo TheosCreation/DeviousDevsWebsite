@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SceneRenderer | BrutalForge v0.2.0</title>
+  <meta name="description" content="Baked vertex ambient occlusion for Retro materials, like primitive-based AO but on imported meshes as they are (no triangles are added, keeping the…">
+  <meta name="bf-root" content="../">
+  <meta name="bf-version" content="v0.2.0">
+  <meta name="bf-area" content="api">
+  <meta name="bf-page" content="api/BrutalForge.Runtime.Rendering.SceneRenderer.html">
+  <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="bar1">
+      <a class="brand" href="../index.html"><img src="../assets/brutalforge-icon.png" alt="" width="30" height="30"><span class="brand-name">BrutalForge</span><span class="brand-sub">Documentation</span></a>
+      <button class="search-btn" type="button" data-search aria-label="Search the documentation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+      <a class="icon-link" href="https://github.com/TheosCreation/BrutalForge" title="BrutalForge on GitHub" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span class="sr">GitHub</span></a>
+    </div>
+    <div class="bar2">
+      <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.2.0">v0.2.0</option></select></label>
+      <nav class="areas" aria-label="Documentation">
+        <a href="../manual/index.html">User Manual</a>
+        <a href="../api/index.html" aria-current="page">Script Reference</a>
+        <a class="ext" href="https://learn.microsoft.com/dotnet/csharp/" rel="noopener">Learn C#</a>
+        <a class="ext" href="https://learnopengl.com/" rel="noopener">Shaders (GLSL)</a>
+      </nav>
+    </div>
+  </header>
+  <div id="bf-old" class="old-banner" hidden></div>
+  <div class="layout">
+    <aside class="side" id="bf-side">
+      <input id="bf-filter" type="search" placeholder="Filter by title" aria-label="Filter the navigation">
+      <nav id="bf-tree" aria-label="Pages"><a href="../manual/index.html">User Manual</a><br><a href="../api/index.html">Script Reference</a></nav>
+    </aside>
+    <main id="main" class="content">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">Script Reference</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#ns-BrutalForge-Runtime-Rendering">BrutalForge.Runtime.Rendering</a></nav>
+      <h1>SceneRenderer</h1><p class="lead">
+            Baked vertex ambient occlusion for Retro materials, like primitive-based AO but on imported meshes as they are
+            (no triangles are added, keeping the low-poly look and draw cost): each vertex casts a hemisphere of short rays (the
+            material's Reach) against the level's opaque geometry, and the fraction that hits nearby surfaces becomes
+            <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneVertex.html#Occlusion">Occlusion</a>. Strength, contrast, brightness steps and tint are applied in the world shader, so
+            editing them needs no re-bake.
+            </p><p class="meta">Sealed class in <a href="index.html#ns-BrutalForge-Runtime-Rendering">BrutalForge.Runtime.Rendering</a> &middot; BrutalForge.Runtime</p><h2 id="definition">Definition</h2><ul class="definition"><li><b>Type:</b> Sealed class</li><li><b>Namespace:</b> <a href="index.html#ns-BrutalForge-Runtime-Rendering">BrutalForge.Runtime.Rendering</a></li><li><b>Assembly:</b> BrutalForge.Runtime</li><li><b>Implements:</b> <code>IDisposable</code></li></ul><pre class="sig"><code><span class="kw">public</span> <span class="kw">sealed</span> <span class="kw">class</span> SceneRenderer : IDisposable</code></pre><h2 id="remarks">Remarks</h2><div class="remarks"><p>Occlusion lives on vertices, so on a large triangle it would spread from an occluded corner across the whole
+            triangle as a dark wedge; it fades out instead on triangles much longer than the reach (see <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneRenderer.html#SizeFade">SizeFade</a>). Bakes run
+            on a background task with half the cores at below-normal priority, cancel when superseded, and are cached by the level
+            geometry and AO reach, in memory and under <code>.cache/ambient-occlusion</code>, so material edits and reloads of unchanged
+            geometry reuse them.</p></div><h2 id="fields">Fields</h2><table class="members"><thead><tr><th>Field</th><th>Description</th></tr></thead><tbody><tr id="Ambient"><td class="name"><a href="#Ambient">Ambient</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> Ambient;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Exposure"><td class="name"><a href="#Exposure">Exposure</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">float</span> Exposure;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="FaceGridMajorSpacing"><td class="name"><a href="#FaceGridMajorSpacing">FaceGridMajorSpacing</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">const</span> <span class="kw">float</span> FaceGridMajorSpacing = 2;</code></pre><p class="docsummary">Major face grid lines fall every this many world units, or on every line when the grid is coarser.</p></td></tr><tr id="Headlamp"><td class="name"><a href="#Headlamp">Headlamp</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> Headlamp;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Lighting"><td class="name"><a href="#Lighting">Lighting</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> Lighting;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="RetroEffects"><td class="name"><a href="#RetroEffects">RetroEffects</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> RetroEffects;</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="UseTextures"><td class="name"><a href="#UseTextures">UseTextures</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> UseTextures;</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table><h2 id="constructors">Constructors</h2><table class="members"><thead><tr><th>Constructor</th><th>Description</th></tr></thead><tbody><tr id="-ctor"><td class="name"><a href="#-ctor">SceneRenderer</a></td><td><pre class="sig small"><code><span class="kw">public</span> SceneRenderer(IEnumerable features);</code></pre><p class="docsummary">Creates the renderer for the current GL context, with the game's features in the order they draw.</p></td></tr></tbody></table><h2 id="methods">Methods</h2><table class="members"><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr id="BeginDrawFrame"><td class="name"><a href="#BeginDrawFrame">BeginDrawFrame</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> BeginDrawFrame();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="Dispose"><td class="name"><a href="#Dispose">Dispose</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> Dispose();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="DrawFrame"><td class="name"><a href="#DrawFrame">DrawFrame</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> DrawFrame(IRenderWorld world, RenderCamera camera, int2 outputSize, <span class="kw">float</span> alpha);</code></pre><p class="docsummary">
+            Draws the game's frame to the window: the world from <code>camera</code> at the <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneRenderer.html#Quality">Quality</a> resolution,
+            post-processing, the game's overlays, then scales it to <code>outputSize</code>.
+            </p></td></tr><tr id="ExcludeFromSelectionOutline"><td class="name"><a href="#ExcludeFromSelectionOutline">ExcludeFromSelectionOutline</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">static</span> <span class="kw">void</span> ExcludeFromSelectionOutline(<span class="kw">string</span> componentType);</code></pre><p class="docsummary">
+            Leaves objects holding a component of <code>componentType</code> out of the selection outline, for components
+            whose editor tool draws its own (e.g. sculpted terrain, whose silhouette would rebuild over every triangle each
+            sculpted frame). Plugins call this when they register the component.
+            </p></td></tr><tr id="ReadFramePixels"><td class="name"><a href="#ReadFramePixels">ReadFramePixels</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">byte</span>[] ReadFramePixels(int2 size);</code></pre><p class="docsummary">
+            Reads the window's frame as drawn so far as RGBA8 rows, bottom row first. Called from a frame-end service, after the
+            world is drawn and before the UI is drawn over it, this is a clean in-game screenshot (such as a Workshop thumbnail).
+            </p></td></tr><tr id="ReloadShaders"><td class="name"><a href="#ReloadShaders">ReloadShaders</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">bool</span> ReloadShaders();</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="ReplaceEditorEntities"><td class="name"><a href="#ReplaceEditorEntities">ReplaceEditorEntities</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> ReplaceEditorEntities(SceneGeometry scene, AssetMounts assets, IReadOnlySet entities);</code></pre><p class="docsummary">
+            Rebuilds the meshes of <code>entities</code> from <code>scene</code>'s current surfaces. Static batches
+            that held any of them are rebuilt without them; the entities get their own (unbatched) meshes until the next full load.
+            </p></td></tr><tr id="SetMap"><td class="name"><a href="#SetMap">SetMap</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> SetMap(SceneGeometry scene, AssetMounts assets, Action startupTrace = <span class="kw">null</span>, <span class="kw">bool</span> prepareEnemyVisuals = <span class="kw">true</span>, SceneRendererPreparedMaterialTextures preparedMaterialTextures = <span class="kw">null</span>, IReadOnlyDictionary preparedEnemyModels = <span class="kw">null</span>);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="SetOverrideTexture"><td class="name"><a href="#SetOverrideTexture">SetOverrideTexture</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> SetOverrideTexture(<span class="kw">string</span> path);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="SetPrefabPlacementPreview"><td class="name"><a href="#SetPrefabPlacementPreview">SetPrefabPlacementPreview</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> SetPrefabPlacementPreview(<span class="kw">string</span> prefabId, float3 position);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="UpdateEditorGeometry"><td class="name"><a href="#UpdateEditorGeometry">UpdateEditorGeometry</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdateEditorGeometry(SceneGeometry scene, ISet entities);</code></pre><p class="nodoc">Not yet documented.</p></td></tr><tr id="UpdateEditorGeometryRange"><td class="name"><a href="#UpdateEditorGeometryRange">UpdateEditorGeometryRange</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdateEditorGeometryRange(SceneGeometry scene, <span class="kw">string</span> entity, MeshRange range);</code></pre><p class="docsummary">Re-uploads only the changed part of one entity's single surface (same topology): its vertex range for chunked
+            surfaces, otherwise its index range, falling back to <a class="docLink" href="BrutalForge.Runtime.Rendering.SceneRenderer.html#UpdateEditorGeometry">UpdateEditorGeometry</a> the first time.</p></td></tr><tr id="UpdateEditorSurfaces"><td class="name"><a href="#UpdateEditorSurfaces">UpdateEditorSurfaces</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> UpdateEditorSurfaces(SceneGeometry scene, <span class="kw">string</span> entity, MeshRange range);</code></pre><p class="docsummary">Re-uploads the vertex and index range of every chunked mesh drawing one entity's surfaces (e.g. painted terrain slots).</p></td></tr><tr id="VerifyFrame"><td class="name"><a href="#VerifyFrame">VerifyFrame</a></td><td><pre class="sig small"><code><span class="kw">public</span> <span class="kw">void</span> VerifyFrame(int2 size);</code></pre><p class="nodoc">Not yet documented.</p></td></tr></tbody></table>
+      <footer class="foot">
+        <p>BrutalForge v0.2.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.2.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+      </footer>
+    </main>
+    <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#definition">Definition</a></li><li class="l2"><a href="#remarks">Remarks</a></li><li class="l2"><a href="#fields">Fields</a></li><li class="l2"><a href="#constructors">Constructors</a></li><li class="l2"><a href="#methods">Methods</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>
+  </div>
+  <dialog id="bf-search" aria-label="Search">
+    <form method="dialog" class="search-form">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="bf-query" type="search" autocomplete="off" spellcheck="false" placeholder="Search types, members and manual pages" aria-label="Search">
+      <button type="submit" class="search-close" aria-label="Close search">Esc</button>
+    </form>
+    <ul id="bf-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>&uarr;</kbd><kbd>&darr;</kbd> to move, <kbd>Enter</kbd> to open</p>
+  </dialog>
+  <script src="../assets/docs-data.js"></script>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>

@@ -3,6 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // The BrutalForge Script Reference moved from /brutalforge/reference/ to /brutalforge/docs/api/.
+    (function (p) {
+      var prefix = "/brutalforge/reference/";
+      if (p.indexOf(prefix) === 0) location.replace("/brutalforge/docs/api/" + p.slice(prefix.length) + location.hash);
+    })(location.pathname);
+  </script>
   <title>Page not found | Devious Devs</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="/favicon.ico" sizes="48x48">

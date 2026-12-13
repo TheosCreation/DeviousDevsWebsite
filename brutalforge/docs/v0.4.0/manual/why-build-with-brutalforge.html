@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why build with BrutalForge? | BrutalForge v0.4.0</title>
+  <meta name="description" content="BrutalForge is a C# game engine and editor built around a practical idea: the tools should help you spend more time making your game and less time fighting y…">
+  <meta name="bf-root" content="../">
+  <meta name="bf-version" content="v0.4.0">
+  <meta name="bf-area" content="manual">
+  <meta name="bf-page" content="manual/why-build-with-brutalforge.html">
+  <link rel="icon" type="image/png" href="../assets/brutalforge-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="bar1">
+      <a class="brand" href="../index.html"><img src="../assets/brutalforge-icon.png" alt="" width="30" height="30"><span class="brand-name">BrutalForge</span><span class="brand-sub">Documentation</span></a>
+      <button class="search-btn" type="button" data-search aria-label="Search the documentation"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+      <a class="icon-link" href="https://github.com/TheosCreation/BrutalForge" title="BrutalForge on GitHub" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span class="sr">GitHub</span></a>
+    </div>
+    <div class="bar2">
+      <button class="side-toggle" type="button" aria-controls="bf-side" aria-expanded="false">Contents</button>
+      <label class="version"><span>Version:</span> <select id="bf-version" aria-label="Documentation version"><option value="v0.4.0">v0.4.0</option></select></label>
+      <nav class="areas" aria-label="Documentation">
+        <a href="../manual/index.html" aria-current="page">User Manual</a>
+        <a href="../api/index.html">Script Reference</a>
+        <a class="ext" href="https://learn.microsoft.com/dotnet/csharp/" rel="noopener">Learn C#</a>
+        <a class="ext" href="https://learnopengl.com/" rel="noopener">Shaders (GLSL)</a>
+      </nav>
+    </div>
+  </header>
+  <div id="bf-old" class="old-banner" hidden></div>
+  <div class="layout">
+    <aside class="side" id="bf-side">
+      <input id="bf-filter" type="search" placeholder="Filter by title" aria-label="Filter the navigation">
+      <nav id="bf-tree" aria-label="Pages"><a href="../manual/index.html">User Manual</a><br><a href="../api/index.html">Script Reference</a></nav>
+    </aside>
+    <main id="main" class="content">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Documentation</a><span aria-hidden="true">&rsaquo;</span><a href="index.html">User Manual</a><span aria-hidden="true">&rsaquo;</span><a href="index.html#introduction">Introduction</a></nav>
+      <h1 id="why-build-with-brutalforge">Why build with BrutalForge?</h1><p>BrutalForge is a C# game engine and editor built around a practical idea: the tools
+should help you spend more time making your game and less time fighting your workflow.
+It is not a claim of complete Unity feature parity. It is an alternative for developers
+who value a focused, inspectable engine and control over their project.</p>
+<h2 id="spend-less-time-sorting-through-noise">Spend less time sorting through noise</h2>
+<p><strong>Ever run the game and find the console buried under messages from systems you are not
+working on?</strong> BrutalForge's debug filters let you switch registered debug-log categories
+on or off, so you can focus on the output that matters to the issue you are investigating.
+The editor console also supports collapsing duplicate messages and clearing on Play.</p>
+<h2 id="work-with-more-than-one-prefab">Work with more than one prefab</h2>
+<p><strong>Ever wanted to inspect or edit two prefabs side by side?</strong> Open a prefab in its own
+window and keep it available while you work in another. This makes comparing setups and
+moving between related assets less disruptive than repeatedly closing and reopening the
+same document.</p>
+<h2 id="choose-when-code-recompiles">Choose when code recompiles</h2>
+<p><strong>Ever had a code change interrupt a play session at the wrong time?</strong> Compilation
+behavior is configurable. By default, BrutalForge watches C# files in the player project
+and its project references, then compiles after you return focus to the editor. You can
+instead compile when a watched file changes, even while the editor stays focused, or
+turn automatic compilation off and compile manually.</p>
+<p>When you compile during Play, the current game process is stopped, rebuilt, and restarted.
+That gives you a fresh run with your code changes, but resets gameplay state; it does not
+preserve the current playthrough. Manual compilation is also available from the editor.</p>
+<h2 id="build-the-game-before-the-visuals">Build the game before the visuals</h2>
+<p><strong>Want to prove the gameplay before you have finished the art?</strong> Start with the generated
+game template and build your rules and behavior in C#. The engine and editor are separate
+from the game project, and the player does not need to reference the editor. You can
+develop the game foundation first and connect authored scenes, prefabs, models, UI, and
+other content as it becomes available.</p>
+<h2 id="keep-the-engine-editor-and-game-decoupled">Keep the engine, editor, and game decoupled</h2>
+<p>The shared runtime does not depend on the editor or on any game. The editor
+works with game projects through shared runtime contracts and an optional project preview
+extension. This separation helps keep game-specific rules in the game and reusable systems
+in the engine.</p>
+<h2 id="make-and-inspect-changes-in-context">Make and inspect changes in context</h2>
+<p>BrutalForge's editor includes a hierarchy, inspector, content browser, scene and UI editing,
+and Play controls. During Play, you can inspect the running scene and apply supported
+inspector edits; stopping Play discards those runtime edits and restores the authored scene.
+Prefab and hierarchy workflows include creating prefabs from scene objects, editing
+hierarchy relationships, and Undo/Redo for supported operations.</p>
+<p>The editor also includes animation timeline tools for previewing and editing supported
+transform tracks, along with scene and UI canvas manipulation tools. These workflows are
+part of the project rather than a requirement to launch the game player.</p>
+<h2 id="start-a-separate-game-project">Start a separate game project</h2>
+<p>Create a game from the supplied template through the Rider integration or command line.
+It creates separate Game, Player, and Editor projects, with a working native scene to build
+on. The generated editor uses the shared editor rather than copying its implementation
+into each game.</p>
+<h2 id="test-every-feature">Test every feature</h2>
+<p><strong>Want to know a change did not break something three systems away?</strong> Games, plugins and the
+engine are ordinary .NET code with no closed runtime in the way, so you can write automated
+checks for anything: component logic, scene and prefab loading, physics, navigation, UI
+bindings, serialization, asset cooking and full player builds. A check is a small console
+project that references your game or plugin and the engine; it loads project and scene
+documents, runs the simulation and asserts on the results, and checks that need rendering open a
+hidden window. Scenes, prefabs and assets are text (JSON), so fixtures diff cleanly in Git. The
+engine and plugins are developed this way: every plugin keeps its checks in
+<code>Plugins/&lt;Area&gt;/Tests</code>, and CI can run the same executables.</p>
+<h2 id="built-for-ai-coding-agents">Built for AI coding agents</h2>
+<p>BrutalForge is designed to be easy for AI assistants to work on, not just people:</p>
+<ul>
+<li><strong>Built-in MCP server.</strong> <code>BrutalForge.Mcp</code> lets MCP clients (Claude Code, Cursor, VS Code and
+others) inspect a project directly: project info, asset search, scenes, entities and component
+defaults, plus guarded saved-file edits. See <a href="coding-agent-mcp-server.html">Coding-agent MCP server</a>.</li>
+<li><strong>Everything is text.</strong> Code is C#, and scenes, prefabs, materials, input and project settings are
+JSON with stable IDs, so an agent can read, diff and edit them like source code.</li>
+<li><strong>Documented APIs.</strong> XML comments on public types feed IDE hover help and the
+<a href="../api/index.html">Script Reference</a>; this README holds the
+architecture guide, and <code>AGENTS.md</code> gives agents the repository's rules.</li>
+<li><strong>Verifiable changes.</strong> Agents can build from the command line and run the same automated checks
+as you, so their work is tested rather than guessed.</li>
+</ul>
+<h2 id="know-what-you-are-adopting">Know what you are adopting</h2>
+<p>BrutalForge is an actively developed engine, not a drop-in replacement with every Unity
+feature or package. Some general-purpose authoring and runtime features are still in
+development, and project-specific behavior may need to be implemented in your game. The
+benefit is a focused foundation whose runtime/editor boundary and project code are yours
+to understand and extend.</p>
+<p>See the <a href="https://github.com/TheosCreation/BrutalForge/blob/v0.4.0/README.md">project overview</a> for setup, project structure, workflows, and current
+limitations.</p>
+<nav class="pager"><a class="prev" href="status.html"><span>Previous</span>Status</a><a class="next" href="engine-guide.html"><span>Next</span>Engine guide</a></nav>
+      <footer class="foot">
+        <p>BrutalForge v0.4.0 &middot; Built on <a href="https://github.com/ahwootech/BRUTAL" rel="noopener">BRUTAL</a> &middot; &copy; 2026 <a href="https://deviousdevs.co.nz/" rel="noopener">Devious Devs</a></p>
+        <p><a href="https://github.com/TheosCreation/BrutalForge" rel="noopener">Source</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/releases/tag/v0.4.0" rel="noopener">Release notes</a> &middot; <a href="https://github.com/TheosCreation/BrutalForge/issues/new" rel="noopener">Report a problem with the docs</a> &middot; <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a></p>
+      </footer>
+    </main>
+    <aside class="toc" aria-label="On this page"><div class="toc-title">On this page</div><ul><li class="l2"><a href="#spend-less-time-sorting-through-noise">Spend less time sorting through noise</a></li><li class="l2"><a href="#work-with-more-than-one-prefab">Work with more than one prefab</a></li><li class="l2"><a href="#choose-when-code-recompiles">Choose when code recompiles</a></li><li class="l2"><a href="#build-the-game-before-the-visuals">Build the game before the visuals</a></li><li class="l2"><a href="#keep-the-engine-editor-and-game-decoupled">Keep the engine, editor, and game decoupled</a></li><li class="l2"><a href="#make-and-inspect-changes-in-context">Make and inspect changes in context</a></li><li class="l2"><a href="#start-a-separate-game-project">Start a separate game project</a></li><li class="l2"><a href="#test-every-feature">Test every feature</a></li><li class="l2"><a href="#built-for-ai-coding-agents">Built for AI coding agents</a></li><li class="l2"><a href="#know-what-you-are-adopting">Know what you are adopting</a></li></ul><a class="totop" href="#top">&uarr; Back to top</a></aside>
+  </div>
+  <dialog id="bf-search" aria-label="Search">
+    <form method="dialog" class="search-form">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+      <input id="bf-query" type="search" autocomplete="off" spellcheck="false" placeholder="Search types, members and manual pages" aria-label="Search">
+      <button type="submit" class="search-close" aria-label="Close search">Esc</button>
+    </form>
+    <ul id="bf-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>&uarr;</kbd><kbd>&darr;</kbd> to move, <kbd>Enter</kbd> to open</p>
+  </dialog>
+  <script src="../assets/docs-data.js"></script>
+  <script src="../assets/docs.js"></script>
+</body>
+</html>
