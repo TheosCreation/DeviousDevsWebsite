@@ -359,6 +359,29 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .doc th, .doc td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 .doc th { background: var(--ink-2); font-family: var(--mono); font-size: 0.85rem; text-transform: uppercase; }
 
+/* BrutalForge engine page and home-page engine band */
+.engine-art { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--ink-2); border: 2px solid var(--paper); }
+.engine-art img { width: 42%; max-width: 260px; }
+.engine-band { display: grid; grid-template-columns: 160px minmax(0, 1fr) auto; gap: 28px; align-items: center; }
+.engine-band > img { width: 160px; }
+.engine-band h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 6px 0 8px; }
+.engine-band p { margin: 0; max-width: 620px; color: var(--paper-dim); }
+@media (max-width: 860px) { .engine-band { grid-template-columns: 1fr; } .engine-band > img { width: 112px; } }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px; margin-top: 20px; }
+.tile { display: block; border: 2px solid var(--line); padding: 16px 18px; color: var(--paper); text-decoration: none; }
+.tile:hover { border-color: var(--paper); color: var(--paper); }
+.tile h3 { font-size: 1.15rem; margin: 6px 0 6px; }
+.tile h3::after { content: " \2192"; color: var(--red); }
+.tile p { margin: 0; color: var(--paper-dim); font-size: 0.95rem; }
+.built-on { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; align-items: center; }
+.built-on img { width: 100%; }
+@media (max-width: 760px) { .built-on { grid-template-columns: 1fr; } .built-on img { max-width: 220px; } }
+.doc pre { background: var(--ink-2); border: 1px solid var(--line); padding: 12px 14px; overflow-x: auto; font-size: 0.88rem; }
+.doc code { font-family: var(--mono); font-weight: 400; font-size: 0.92em; }
+.doc pre code { font-size: inherit; }
+.doc .lead { font-size: 1.1rem; max-width: 760px; }
+.doc .warn { border-left: 3px solid var(--red); padding: 4px 0 4px 14px; color: var(--paper-dim); }
+
 /* Footer */
 .site-footer { border-top: 3px solid var(--paper); padding: 32px 0 40px; color: var(--paper-dim); font-size: 0.92rem; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: center; }

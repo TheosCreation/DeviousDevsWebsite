@@ -6,6 +6,8 @@ Source of https://deviousdevs.co.nz, served by GitHub Pages from `main` (root). 
 | --- | --- |
 | Studio home (featured game, games grid, about, contact) | `index.html` |
 | Game pages | `games/<game>/index.html` |
+| BrutalForge engine page and modding guide | `brutalforge/index.html`, `brutalforge/modding/index.html` |
+| BrutalForge Script Reference (generated: the BrutalForge repository's Script Reference workflow commits it on each release tag; do not edit by hand) | `brutalforge/reference/` |
 | Privacy Policy | `privacy.html` |
 | Terms and Conditions | `terms.html` |
 | Not found (GitHub Pages serves it for any missing URL, so it uses root-relative `/` links) | `404.html` |

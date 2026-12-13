@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modding guide: C# and asset mods | BrutalForge</title>
+  <meta name="description" content="How to write C# code mods and asset mods for You're Here Again and other BrutalForge games, and how to add mod support to your own BrutalForge game.">
+  <link rel="canonical" href="https://deviousdevs.co.nz/brutalforge/modding/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Devious Devs">
+  <meta property="og:title" content="BrutalForge modding guide">
+  <meta property="og:description" content="Write C# code mods and asset mods for You're Here Again and other BrutalForge games.">
+  <meta property="og:url" content="https://deviousdevs.co.nz/brutalforge/modding/">
+  <meta property="og:image" content="https://deviousdevs.co.nz/assets/brutalforge-icon.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans:wght@400;600&family=Merriweather:wght@900&display=swap">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="home" href="../../"><img src="../../assets/wordmark.png" alt="Devious Devs" width="700" height="100"></a>
+      <nav>
+        <a href="../../#games">Games</a>
+        <a href="../" aria-current="page">Engine</a>
+        <a href="../../#about">About</a>
+        <a href="../../#contact">Contact</a>
+        <a class="nav-discord" href="https://discord.gg/RXtXguPNsE" rel="noopener"><svg aria-hidden="true"><use href="../../assets/social.svg#discord"/></svg>Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <a class="back" href="../">&larr; BrutalForge</a>
+    <h1>Modding guide</h1>
+    <p class="lead">BrutalForge games can load asset mods and trusted C# code mods. This guide uses You're Here Again as the example. Look up any engine or game type in the <a href="../reference/">Script Reference</a>, and share your mods on <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a>.</p>
+    <p>Contents: <a href="#first-mod">Your first C# mod</a> &middot; <a href="#example">What the example does</a> &middot; <a href="#package">Package a code mod</a> &middot; <a href="#assets">Asset mods</a> &middot; <a href="#sdk">Export the SDK</a> &middot; <a href="#your-game">Add mod support to your game</a></p>
+
+    <h2 id="first-mod">Build and run your first C# mod</h2>
+    <p>C# mods run in the campaign. They use public game types, inherit game behaviours, subscribe to combat events, register new scene components and add services that run during the player loop. Mods can also ship assets and replace assets the game loads by ID.</p>
+    <ol>
+      <li>Unzip the mod SDK for your game build. Install the <a href="https://dotnet.microsoft.com/download/dotnet/10.0" rel="noopener">.NET 10 SDK</a> and open <code>Mod.csproj</code> in Rider or another C# editor.</li>
+      <li>Build it with <code>dotnet build Mod.csproj -c Release</code>. In a standalone SDK folder, the output is <code>bin/Release/net10.0</code>.</li>
+      <li>Find the game's <code>YoureHereAgain_Data</code> folder beside the executable. For an unpackaged build, use the folder containing <code>game.project.json</code>. Create <code>CodeMods/example.encounter-timer</code> there.</li>
+      <li>Copy <code>code-mod.json</code>, <code>Example.EncounterTimer.dll</code> and its <code>.deps.json</code> from the build output into that folder.</li>
+      <li>Add <code>--enable-code-mods</code> to the game's launch options and launch it. Start a campaign level. Encounter Timer logs when it attaches and reports elapsed time and kill count on credited enemy deaths. On Windows, launch from a terminal with output redirected if you want a file to inspect:
+        <pre><code>Start-Process -FilePath .\YoureHereAgain.exe -ArgumentList '--enable-code-mods' -Wait -RedirectStandardOutput encounter-timer.log</code></pre>
+      </li>
+    </ol>
+    <p class="warn">Code mods run with the same permissions as the game. Only install code you trust. Remove the launch flag to start without C# mods, or move a mod folder out of <code>CodeMods</code> to disable that mod. Restart the game after editing a DLL. Workshop content cannot activate the C# loader.</p>
+
+    <h2 id="example">What the example does</h2>
+    <p><code>Mod</code> implements <code>ICodeMod</code>. Its <code>SceneStarted</code> callback creates a runtime entity and attaches <code>EncounterTimer</code>, a class that inherits the game's <code>GameBehaviour</code>. The component subscribes to <code>EnemyDied</code> in <code>Start</code>, tracks simulation time in <code>Update</code> and unsubscribes in <code>Stop</code>. The event provides the actual <code>Enemy</code> instance, so mod code can work with a live game object.</p>
+    <p>Use these entry points for your own mechanics:</p>
+    <table>
+      <thead><tr><th>Entry point</th><th>Use</th></tr></thead>
+      <tbody>
+        <tr><td><code>RegisterComponents</code></td><td>Register scene components and optional custom IDs. The default discovers schema-backed components in the entry assembly. Keep the SDK's source generator in your project to generate schemas for new components and code assets.</td></tr>
+        <tr><td><code>ConfigureScene</code></td><td>Register dependencies for scene components. Scene instances are discarded when the level's scripts stop.</td></tr>
+        <tr><td><code>SceneStarted</code></td><td>Query the live <code>SceneWorld</code>, create entities and attach components. Called for each gameplay script world as it starts.</td></tr>
+        <tr><td><code>ConfigureSession</code></td><td>Register services that persist across levels. Use <code>AddPlayerService&lt;T&gt;()</code> with interfaces such as <code>IPlayerFrameService</code>, <code>IPlayerAfterSimulationService</code> or <code>IPlayerRenderService</code>.</td></tr>
+      </tbody>
+    </table>
+    <p>Reference game types and derive from public, inheritable classes such as <code>GameBehaviour</code> and <code>Enemy</code>. The public combat events include <code>EnemySpawned</code>, <code>EnemyDamaged</code>, <code>EnemyDied</code> and <code>WeaponFired</code>. The SDK exposes the game and engine APIs for the matching build. C# accessibility rules still apply to sealed and internal implementation details. Test against each game update you support.</p>
+
+    <h2 id="package">Package a code mod</h2>
+    <p>Change the assembly name and namespace in the starter for your mod. Set the manifest's <code>assembly</code> to your DLL filename and <code>entryType</code> to the full name of your entry class. Give the class a public parameterless constructor.</p>
+    <pre><code>{
+  "format": "brutalforge.code-mod",
+  "version": 1,
+  "assembly": "Example.EncounterTimer.dll",
+  "entryType": "Example.EncounterTimer.Mod"
+}</code></pre>
+    <p>Ship the manifest, your DLL and any private dependencies in one folder. Include the generated <code>.deps.json</code> when using SDK build output. Game and engine assemblies come from the running game, so leave SDK reference DLLs and the generator out of the release. Each mod has its own dependency load context and shares assemblies provided by the host. Mods load in ordinal folder-name order.</p>
+
+    <h2 id="assets">Asset mods</h2>
+    <p>Install asset content under <code>Assets/Game/Mods/&lt;mod-id&gt;</code> inside the game data folder. Include an <code>assets.json</code> BrutalForge catalog and a <code>mod.json</code> manifest. Asset mods mount at startup, never run code and load without the C# launch flag.</p>
+    <pre><code>{
+  "format": "brutalforge.mod",
+  "version": 1,
+  "id": "example.encounter-timer",
+  "name": "Encounter Timer",
+  "priority": 0,
+  "overrides": []
+}</code></pre>
+    <p>The folder name matches the manifest ID. A catalog entry points to a file relative to that folder. Use fresh IDs for new assets. To replace a base asset, keep its exact ID and type, copy relevant tags and declare the ID in <code>overrides</code>. Higher priority mods load later. If two mods replace the same asset, the later mod supplies the whole asset. Gameplay code can load custom catalog entries by ID when it has the scene's <code>GameAssetCatalog</code>.</p>
+    <p>A code mod that ships assets needs both folders: <code>CodeMods/&lt;mod-id&gt;</code> for the code and <code>Assets/Game/Mods/&lt;mod-id&gt;</code> for the assets. <code>BrutalForge.Cli package-mod &lt;mod&gt; &lt;Mods folder&gt;</code> cooks an asset mod for binary-only distribution.</p>
+
+    <h2 id="sdk">Export the SDK from the game source</h2>
+    <p>Run from the BrutalForge checkout. Use an absolute output path and match the configuration of the game build you plan to distribute.</p>
+    <pre><code>dotnet msbuild Games/YoureHereAgain/Runtime/YoureHereAgain.Game.csproj -restore -t:ExportModSdk -p:Configuration=Release "-p:ModSdkOutput=$PWD/.build/YoureHereAgain-ModSdk"</code></pre>
+    <p>Zip the resulting SDK folder for modders. It contains compile-time references, the schema generator, this guide and the starter project. The SDK export is separate from publishing the game.</p>
+
+    <h2 id="your-game">Add mod support to your own game</h2>
+    <p>Asset mods work in every BrutalForge game. For C# mods, reference <code>Engine/BrutalForge.Modding/BrutalForge.Modding.csproj</code> from your game. The game chooses when to call <code>CodeMods.Load</code> and which local folder it reads. Keep that folder separate from downloaded content.</p>
+    <ul>
+      <li>Forward <code>RegisterComponents</code> after the game's own component registrations.</li>
+      <li>Call <code>ConfigureScene</code> and <code>ConfigureSession</code> when building the matching dependency containers.</li>
+      <li>Call <code>SceneStarted</code> after the live scene is ready.</li>
+      <li>Expose public game types, and share matching compile-time references and the schema generator with modders.</li>
+    </ul>
+    <p>Code runs in the player process with the player's permissions. Restart the process to change loaded code. See <a href="https://github.com/TheosCreation/BrutalForge/tree/master/Engine/BrutalForge.Modding" rel="noopener"><code>ICodeMod</code> and <code>CodeMods</code></a> in the engine source and the engine guide in the <a href="https://github.com/TheosCreation/BrutalForge#content-directories-and-mods" rel="noopener">BrutalForge README</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="../../assets/wordmark.png" alt="Devious Devs" width="700" height="100">
+      <nav>
+        <a href="../../privacy.html">Privacy Policy</a>
+        <a href="../../terms.html">Terms and Conditions</a>
+      </nav>
+      <span class="copy">&copy; 2026 Devious Devs</span>
+    </div>
+  </footer>
+</body>
+</html>
