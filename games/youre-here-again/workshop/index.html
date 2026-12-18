@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make a Steam Workshop level for You're Here Again | Devious Devs</title>
+  <meta name="description" content="How to build a custom level for You're Here Again with the built-in level creator: place geometry and enemies, link keys, rifts and grapples, test it and publish it to Steam Workshop.">
+  <link rel="canonical" href="https://deviousdevs.co.nz/games/youre-here-again/workshop/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Devious Devs">
+  <meta property="og:title" content="Make a Steam Workshop level for You're Here Again | Devious Devs">
+  <meta property="og:description" content="How to build a custom level for You're Here Again with the built-in level creator and publish it to Steam Workshop.">
+  <meta property="og:url" content="https://deviousdevs.co.nz/games/youre-here-again/workshop/">
+  <meta property="og:image" content="https://deviousdevs.co.nz/assets/yha-card.jpg">
+  <meta property="og:image:width" content="1232">
+  <meta property="og:image:height" content="706">
+  <meta property="og:image:alt" content="You're Here Again key art">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Make a Steam Workshop level for You're Here Again | Devious Devs">
+  <meta name="twitter:description" content="How to build a custom level for You're Here Again with the built-in level creator and publish it to Steam Workshop.">
+  <meta name="twitter:image" content="https://deviousdevs.co.nz/assets/yha-card.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+  <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&family=IBM+Plex+Sans:wght@400;600&family=Merriweather:wght@900&display=swap">
+  <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="home" href="../../../"><img src="../../../assets/wordmark.png" alt="Devious Devs" width="700" height="100"></a>
+      <nav>
+        <a href="../../../#games" aria-current="page">Games</a>
+        <a href="../../../#tools">Tools</a>
+        <a href="../../../#about">About</a>
+        <a href="../../../#contact">Contact</a>
+        <a class="nav-discord" href="https://discord.gg/RXtXguPNsE" rel="noopener"><svg aria-hidden="true"><use href="../../../assets/social.svg#discord"/></svg>Discord</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap doc">
+    <a class="back" href="../">&larr; You're Here Again</a>
+    <h1>Make a Workshop level</h1>
+    <p class="lead"><strong>You're Here Again</strong> has a level creator built into the game. It uses the same tools we use to build the campaign. This guide covers making a level, testing it and publishing it to <a href="https://steamcommunity.com/app/3386150/workshop/" rel="noopener">Steam Workshop</a>.</p>
+
+    <h2 id="contents">Contents</h2>
+    <ul>
+      <li><a href="#before">Before you start</a></li>
+      <li><a href="#create">Create a level</a></li>
+      <li><a href="#camera">Move around the editor</a></li>
+      <li><a href="#build">Build the level</a></li>
+      <li><a href="#enemies">Enemies and spawners</a></li>
+      <li><a href="#mechanics">Keys, voids, rifts and grapples</a></li>
+      <li><a href="#settings">Skybox, music and navigation</a></li>
+      <li><a href="#custom">Import your own models and textures</a></li>
+      <li><a href="#test">Test the level</a></li>
+      <li><a href="#publish">Publish to Steam Workshop</a></li>
+      <li><a href="#update">Update or delete a level</a></li>
+      <li><a href="#packs">Asset packs</a></li>
+      <li><a href="#play">Play community levels</a></li>
+      <li><a href="#help">Get help</a></li>
+    </ul>
+
+    <h2 id="before">Before you start</h2>
+    <ul>
+      <li>You need the full game on Steam. You can build and test levels offline, but publishing and downloading need Steam running and signed in.</li>
+      <li>Every level you make is a local <strong>draft</strong> first. Nothing goes to Steam until you choose <strong>Publish</strong>.</li>
+      <li>Want to try the editor without making a level? Choose <strong>Sandbox</strong> on the level select screen, pause, then choose <strong>Edit level</strong>. Sandbox edits are not saved.</li>
+    </ul>
+
+    <h2 id="create">Create a level</h2>
+    <ol>
+      <li>From the main menu, open the level select screen and choose <strong>Workshop</strong>.</li>
+      <li>Open the <strong>My Creations</strong> tab.</li>
+      <li>Type a name in <strong>New creation title</strong> and choose <strong>Create level</strong>.</li>
+      <li>Select your draft and choose <strong>Edit</strong> to open it in the editor.</li>
+    </ol>
+    <p>New levels start from the <em>Starting Island</em> template. It already has the island, the player start, lighting and an AI navigation volume. You can also save your own templates from the <strong>Scene Templates</strong> menu and start new levels from them.</p>
+
+    <h2 id="camera">Move around the editor</h2>
+    <table>
+      <thead><tr><th>Input</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td>Hold right mouse + <code>W</code> <code>A</code> <code>S</code> <code>D</code></td><td>Fly the camera</td></tr>
+        <tr><td><code>Q</code> / <code>E</code> while flying</td><td>Move down / up</td></tr>
+        <tr><td><code>Shift</code> while flying</td><td>Fly at triple speed</td></tr>
+        <tr><td>Mouse wheel</td><td>Change flight speed while flying, otherwise move in and out</td></tr>
+        <tr><td>Middle-drag</td><td>Pan</td></tr>
+        <tr><td><code>Q</code> <code>W</code> <code>E</code> <code>R</code> <code>T</code></td><td>View, Move, Rotate, Scale and Rect tools</td></tr>
+        <tr><td><code>F</code></td><td>Focus the selected object</td></tr>
+        <tr><td>Hold <code>Ctrl</code> while dragging</td><td>Snap</td></tr>
+        <tr><td><code>Ctrl</code>+<code>Z</code> / <code>Ctrl</code>+<code>Y</code></td><td>Undo / redo</td></tr>
+        <tr><td><code>Ctrl</code>+<code>S</code></td><td>Save the level</td></tr>
+      </tbody>
+    </table>
+    <p>Click any object or marker to select it. You can also type its position, rotation and scale in the left panel.</p>
+
+    <h2 id="build">Build the level</h2>
+    <ul>
+      <li><strong>Place objects.</strong> Drag items from the content browser into the view. They land on the surface under the mouse. Search finds items in every folder.</li>
+      <li><strong>Edit objects.</strong> Select an object to change its settings in the Inspector. Use Duplicate, Delete and rename from the hierarchy.</li>
+      <li><strong>Brushes.</strong> Build walls, floors and rooms from brushes. <code>+</code> and <code>-</code> change the grid step, and <code>1</code> to <code>9</code> pick a grid size. Open <strong>CSG &gt; Material Browser</strong> to choose materials, then press <code>P</code> to paint the selected faces.</li>
+      <li><strong>End Level.</strong> Every level needs exactly one <strong>End Level</strong> exit. You cannot test or publish without one, but you can save a draft without one.</li>
+    </ul>
+
+    <h2 id="enemies">Enemies and spawners</h2>
+    <ul>
+      <li>Drag an enemy from the <strong>Enemies</strong> folder to place a spawn point. Enemies that are not linked to a spawner appear when the level starts.</li>
+      <li>Drag in an <strong>Enemy spawner</strong> to make a wave that starts when the player walks into its trigger box. Press <code>T</code> and drag the handles to resize the box.</li>
+      <li>To add enemies to a wave, select the spawner or one of its enemies, then drop more enemies into the view. Or select a spawn point and choose the spawner from its <strong>Trigger spawner</strong> dropdown.</li>
+      <li>Checkpoints keep the state of enemies the player has already fought. A full restart resets every enemy.</li>
+    </ul>
+
+    <h2 id="mechanics">Keys, voids, rifts and grapples</h2>
+    <ul>
+      <li><strong>Keys.</strong> A <strong>Keyhole face</strong> creates its own <strong>Void</strong>. On an enemy spawn, turn on <strong>Spawn with key</strong> and choose the <strong>Linked face</strong>. That enemy drops a key when it dies. A face takes up to four keys.</li>
+      <li><strong>Locked areas.</strong> Select a void and choose <strong>Add linked object</strong>, or select an object and set <strong>Locked by void</strong>. Locked objects stay hidden and inactive until the face receives every key.</li>
+      <li><strong>Rifts.</strong> Dropping a Rift creates a linked pair. Change the partner with <strong>Linked rift</strong>.</li>
+      <li><strong>Dash grapples.</strong> Set the dash speed and return speed, then choose <strong>Edit end point</strong> to move the destination.</li>
+      <li><strong>Waypoint grapples.</strong> Add at least two route points, then set the travel speed, end pause and loop or ping-pong mode.</li>
+    </ul>
+    <p>Selected links show as coloured lines in the view, so you can check what connects to what.</p>
+
+    <h2 id="settings">Skybox, music and navigation</h2>
+    <ul>
+      <li><strong>Skybox.</strong> Choose one from the Skybox dropdown.</li>
+      <li><strong>Music.</strong> Open <strong>Level settings</strong> from the editor menu, pick a track under <strong>Level music</strong>, or choose <strong>Import music...</strong> to add a WAV, OGG or MP3 file. Imported music ships with your level. The editor is silent; you hear the music when you test.</li>
+      <li><strong>Navigation.</strong> Flying enemies need an AI navigation volume. After you change the level's shape, select the volume and rebuild it in the Navigation Inspector.</li>
+    </ul>
+
+    <h2 id="custom">Import your own models and textures</h2>
+    <p>Drop model and texture files into the content browser to import them. Each model becomes a reusable mesh, material and prefab. To change a built-in item, copy it into your own content first. Open a prefab to edit it in the same editor, then choose <strong>Back to level</strong>.</p>
+    <p class="warn">Custom scripts are not loaded from Workshop content. Levels can use every built-in game component. For new code, see the <a href="../../../brutalforge/modding/">modding guide</a>.</p>
+
+    <h2 id="test">Test the level</h2>
+    <ol>
+      <li>Choose <strong>Test level</strong> (or press <code>F5</code>) to play it straight away.</li>
+      <li>Press <code>Esc</code> to pause. In the <strong>Level Editor</strong> panel, choose <strong>Edit level</strong> to go back to the editor where you left off.</li>
+      <li>Save often with <code>Ctrl</code>+<code>S</code>. If you leave with unsaved changes, the game asks whether to save, discard or cancel.</li>
+    </ol>
+
+    <h2 id="publish">Publish to Steam Workshop</h2>
+    <p>You can publish from the pause menu while testing, or from <strong>My Creations</strong>.</p>
+    <ol>
+      <li><strong>Thumbnail.</strong> While testing, find a good view, pause and choose <strong>Take thumbnail</strong>. The game hides the menu and your weapon. Or choose <strong>Choose image</strong> for a PNG or JPEG under 1 MB.</li>
+      <li><strong>Details.</strong> Fill in the title and description. Make the description say what kind of level it is and how hard it is.</li>
+      <li><strong>Publish.</strong> Choose <strong>Publish</strong>. When the upload finishes, choose <strong>Steam page</strong> to open your item.</li>
+      <li><strong>Visibility.</strong> On the Steam page, set who can see the item. If Steam asks you to accept the Workshop agreement, accept it, or the item stays hidden.</li>
+    </ol>
+    <p>Before you publish, play the level through once from start to finish, including the End Level.</p>
+
+    <h2 id="update">Update or delete a level</h2>
+    <ul>
+      <li><strong>Update.</strong> Edit and save your draft. It shows <strong>Pending update</strong>. Add <strong>Change notes</strong> and choose <strong>Push update</strong>. Players get the update automatically.</li>
+      <li><strong>Lost your draft?</strong> Levels you published show an <strong>Edit</strong> button in <strong>Custom Levels</strong>. It downloads the level into a new draft. <strong>My Steam uploads</strong> lists everything you have published.</li>
+      <li><strong>Delete local draft</strong> removes the files on your PC only. The Workshop item stays.</li>
+      <li><strong>Delete from Steam</strong> removes the Workshop item permanently. Your local draft stays, and publishing it again makes a new item.</li>
+    </ul>
+
+    <h2 id="packs">Asset packs</h2>
+    <p>An asset pack shares models, textures and prefabs without a playable level, so it needs no End Level. To use one, install it, select your draft in <strong>My Creations</strong>, then choose <strong>Add to draft</strong>. Its content is copied into your draft, so your level works for players who do not have the pack.</p>
+
+    <h2 id="play">Play community levels</h2>
+    <p>Browse levels in the game under <strong>Workshop &gt; Custom Levels</strong>. Search, sort by votes or date, then choose <strong>Install</strong> and <strong>Play</strong>. You can also subscribe on the <a href="https://steamcommunity.com/app/3386150/workshop/" rel="noopener">Steam Workshop page</a>. Subscribed levels appear in the game.</p>
+
+    <h2 id="help">Get help</h2>
+    <p>Stuck, or found a bug in the editor? Ask in the <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a>. We also like to see what you are building. Read the latest editor changes in the <a href="../updates/">updates and patch notes</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="../../../assets/wordmark.png" alt="Devious Devs" width="700" height="100">
+      <nav>
+        <a href="../../../privacy.html">Privacy Policy</a>
+        <a href="../../../terms.html">Terms and Conditions</a>
+        <a href="../../../presskit/">Press kit</a>
+      </nav>
+      <nav class="socials" aria-label="Devious Devs on social media">
+        <a class="discord" href="https://discord.gg/RXtXguPNsE" rel="noopener" title="Discord"><svg aria-hidden="true"><use href="../../../assets/social.svg#discord"/></svg><span>Join our Discord</span></a>
+        <a href="https://www.youtube.com/channel/UCrbWKZBT27aIOBrEOwMH8Wg" rel="noopener" title="YouTube"><svg aria-hidden="true"><use href="../../../assets/social.svg#youtube"/></svg><span class="sr">YouTube</span></a>
+        <a href="https://www.tiktok.com/@deviousdevs" rel="noopener" title="TikTok"><svg aria-hidden="true"><use href="../../../assets/social.svg#tiktok"/></svg><span class="sr">TikTok</span></a>
+        <a href="https://www.instagram.com/deviousdevs/" rel="noopener" title="Instagram"><svg aria-hidden="true"><use href="../../../assets/social.svg#instagram"/></svg><span class="sr">Instagram</span></a>
+        <a href="https://bsky.app/profile/deviousdevs.bsky.social" rel="noopener" title="Bluesky"><svg aria-hidden="true"><use href="../../../assets/social.svg#bluesky"/></svg><span class="sr">Bluesky</span></a>
+        <a href="https://www.threads.com/@deviousdevs" rel="noopener" title="Threads"><svg aria-hidden="true"><use href="../../../assets/social.svg#threads"/></svg><span class="sr">Threads</span></a>
+        <a href="https://www.linkedin.com/in/devious-devs-642045455/" rel="noopener" title="LinkedIn"><svg aria-hidden="true"><use href="../../../assets/social.svg#linkedin"/></svg><span class="sr">LinkedIn</span></a>
+      </nav>
+      <span class="copy">&copy; 2026 Devious Devs</span>
+    </div>
+  </footer>
+</body>
+</html>

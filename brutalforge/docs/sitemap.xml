@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/animation-and-animator-previews.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/asset-storage.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/build-players.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/coding-agent-mcp-server.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/contribute-to-the-engine.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/contributing.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/create-a-game.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/create-a-plugin.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/dependency-injection.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/discord-rich-presence.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/editable-assets-and-compiled-caches.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/editor.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/engine-guide.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/environment-rendering-and-document-loading.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/events-and-button-connections.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/getting-started.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/highlights.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/license.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/navigation-ground-navmesh-air-octree-and-debugging.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/player-settings-startup-screens-and-credits.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/plugins-and-audio-backends.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/project-and-scene-data.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/repository-layout.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/runtime-input-and-frame-phases.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/scene-scripts.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/shared-authoring-host.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/shared-runtime-and-game-adapters.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/state-machines.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/status.html</loc></url>
+  <url><loc>https://deviousdevs.co.nz/brutalforge/docs/manual/why-build-with-brutalforge.html</loc></url>
+</urlset>

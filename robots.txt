@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://deviousdevs.co.nz/sitemap.xml
+Sitemap: https://deviousdevs.co.nz/brutalforge/docs/sitemap.xml
