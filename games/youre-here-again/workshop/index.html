@@ -49,12 +49,13 @@
     <h2 id="contents">Contents</h2>
     <ul>
       <li><a href="#before">Before you start</a></li>
+      <li><a href="#open">Find Custom Levels</a></li>
       <li><a href="#create">Create a level</a></li>
       <li><a href="#camera">Move around the editor</a></li>
       <li><a href="#build">Build the level</a></li>
       <li><a href="#enemies">Enemies and spawners</a></li>
       <li><a href="#mechanics">Keys, voids, rifts and grapples</a></li>
-      <li><a href="#settings">Skybox, music and navigation</a></li>
+      <li><a href="#settings">Level settings: music, skybox and rank time</a></li>
       <li><a href="#custom">Import your own models and textures</a></li>
       <li><a href="#test">Test the level</a></li>
       <li><a href="#publish">Publish to Steam Workshop</a></li>
@@ -63,22 +64,36 @@
       <li><a href="#play">Play community levels</a></li>
       <li><a href="#help">Get help</a></li>
     </ul>
+    <p>Click any screenshot to see it full size.</p>
 
     <h2 id="before">Before you start</h2>
     <ul>
       <li>You need the full game on Steam. You can build and test levels offline, but publishing and downloading need Steam running and signed in.</li>
       <li>Every level you make is a local <strong>draft</strong> first. Nothing goes to Steam until you choose <strong>Publish</strong>.</li>
-      <li>Want to try the editor without making a level? Choose <strong>Sandbox</strong> on the level select screen, pause, then choose <strong>Edit level</strong>. Sandbox edits are not saved.</li>
     </ul>
+
+    <h2 id="open">Find Custom Levels</h2>
+    <ol>
+      <li>From the main menu, choose <strong>Play</strong>. If this is a new save, pick a difficulty.</li>
+      <li>On the <strong>Level Select</strong> screen, choose <strong>Custom Levels</strong> in the top-right corner.</li>
+    </ol>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-01-level-select.webp"><img src="../../../assets/workshop-01-level-select-960.webp" srcset="../../../assets/workshop-01-level-select-960.webp 960w, ../../../assets/workshop-01-level-select.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="The Level Select screen with the Custom Levels button in the top-right corner" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>Custom Levels is in the top-right corner of Level Select.</figcaption>
+    </figure>
+    <p>The <strong>Custom Levels</strong> page lists community levels and your own. From here you can create a level, search, sort, and open this guide with <strong>Workshop Wiki</strong>.</p>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-02-custom-levels.webp"><img src="../../../assets/workshop-02-custom-levels-960.webp" srcset="../../../assets/workshop-02-custom-levels-960.webp 960w, ../../../assets/workshop-02-custom-levels.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="The Custom Levels page with Create New Level, Workshop Wiki, search, sort buttons, the My levels filter and two level cards" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>The Custom Levels page.</figcaption>
+    </figure>
 
     <h2 id="create">Create a level</h2>
     <ol>
-      <li>From the main menu, open the level select screen and choose <strong>Workshop</strong>.</li>
-      <li>Open the <strong>My Creations</strong> tab.</li>
-      <li>Type a name in <strong>New creation title</strong> and choose <strong>Create level</strong>.</li>
-      <li>Select your draft and choose <strong>Edit</strong> to open it in the editor.</li>
+      <li>On the Custom Levels page, choose <strong>+ Create New Level</strong>. The editor opens straight away with a new draft.</li>
+      <li>Give the level a name later, in <strong>Publish settings</strong> or <strong>Details / Publish</strong> (see <a href="#publish">Publish</a>).</li>
     </ol>
     <p>New levels start from the <em>Starting Island</em> template. It already has the island, the player start, lighting and an AI navigation volume. You can also save your own templates from the <strong>Scene Templates</strong> menu and start new levels from them.</p>
+    <p>The menu bar along the top of the editor has <strong>Save</strong>, <strong>Undo</strong>, <strong>Redo</strong>, <strong>Test level</strong>, <strong>Level settings</strong>, <strong>Publish settings</strong>, <strong>Back to Workshop</strong> and <strong>Workshop wiki</strong>. The <strong>Hierarchy</strong> is on the left, the <strong>Scene</strong> view in the middle, the <strong>Content</strong> browser at the bottom and the <strong>Inspector</strong> on the right.</p>
 
     <h2 id="camera">Move around the editor</h2>
     <table>
@@ -89,6 +104,7 @@
         <tr><td><code>Shift</code> while flying</td><td>Fly at triple speed</td></tr>
         <tr><td>Mouse wheel</td><td>Change flight speed while flying, otherwise move in and out</td></tr>
         <tr><td>Middle-drag</td><td>Pan</td></tr>
+        <tr><td>View cube (top-right of the Scene view)</td><td>Click a face, edge or corner to line up the view. Drag it to orbit.</td></tr>
         <tr><td><code>Q</code> <code>W</code> <code>E</code> <code>R</code> <code>T</code></td><td>View, Move, Rotate, Scale and Rect tools</td></tr>
         <tr><td><code>F</code></td><td>Focus the selected object</td></tr>
         <tr><td>Hold <code>Ctrl</code> while dragging</td><td>Snap</td></tr>
@@ -96,23 +112,39 @@
         <tr><td><code>Ctrl</code>+<code>S</code></td><td>Save the level</td></tr>
       </tbody>
     </table>
-    <p>Click any object or marker to select it. You can also type its position, rotation and scale in the left panel.</p>
+    <p>Click any object or marker to select it. Its position, rotation and scale show in the Inspector, where you can also type them.</p>
 
     <h2 id="build">Build the level</h2>
     <ul>
-      <li><strong>Place objects.</strong> Drag items from the content browser into the view. They land on the surface under the mouse. Search finds items in every folder.</li>
-      <li><strong>Edit objects.</strong> Select an object to change its settings in the Inspector. Use Duplicate, Delete and rename from the hierarchy.</li>
+      <li><strong>Place objects.</strong> Open <strong>BuiltIn &gt; LevelObjects</strong> in the Content browser and drag an item into the Scene view. It lands on the surface under the mouse. The search box finds items in every folder.</li>
+      <li><strong>Edit objects.</strong> Select an object to change its settings in the Inspector. Use Duplicate, Delete and rename from the Hierarchy.</li>
       <li><strong>Brushes.</strong> Build walls, floors and rooms from brushes. <code>+</code> and <code>-</code> change the grid step, and <code>1</code> to <code>9</code> pick a grid size. Open <strong>CSG &gt; Material Browser</strong> to choose materials, then press <code>P</code> to paint the selected faces.</li>
-      <li><strong>End Level.</strong> Every level needs exactly one <strong>End Level</strong> exit. You cannot test or publish without one, but you can save a draft without one.</li>
+      <li><strong>End Level.</strong> Every level needs exactly one <strong>End Level</strong> exit. You can save a draft without one, but not test or publish it. If you choose <strong>Test level</strong> without one, the editor offers <strong>Add end level</strong>, which places one for you. Move it to where the level should finish.</li>
     </ul>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-05-needs-end-level.webp"><img src="../../../assets/workshop-05-needs-end-level-960.webp" srcset="../../../assets/workshop-05-needs-end-level-960.webp 960w, ../../../assets/workshop-05-needs-end-level.webp 1080w" sizes="(min-width: 1000px) 960px, 100vw" alt="The Level needs attention dialog: add an end level object before testing this level, with Add end level and Back to editing buttons" width="1080" height="700" loading="lazy" decoding="async"></a>
+      <figcaption>Testing without an exit asks you to add one.</figcaption>
+    </figure>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-06-end-level.webp"><img src="../../../assets/workshop-06-end-level-960.webp" srcset="../../../assets/workshop-06-end-level-960.webp 960w, ../../../assets/workshop-06-end-level.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="The editor with the new LevelExit selected in the Hierarchy and its End Level settings in the Inspector" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>The new LevelExit. Drag its move handles to put it where the level ends.</figcaption>
+    </figure>
 
     <h2 id="enemies">Enemies and spawners</h2>
     <ul>
-      <li>Drag an enemy from the <strong>Enemies</strong> folder to place a spawn point. Enemies that are not linked to a spawner appear when the level starts.</li>
-      <li>Drag in an <strong>Enemy spawner</strong> to make a wave that starts when the player walks into its trigger box. Press <code>T</code> and drag the handles to resize the box.</li>
+      <li>Open <strong>BuiltIn &gt; Enemies</strong> in the Content browser and drag an enemy into the view to place a spawn point. Enemies that are not linked to a spawner appear when the level starts.</li>
+      <li>Search for <strong>EnemySpawner</strong> and drag it in to make a wave that starts when the player walks into its trigger box (the green box). Press <code>T</code> and drag the handles to resize the box, or type its size in the Inspector.</li>
       <li>To add enemies to a wave, select the spawner or one of its enemies, then drop more enemies into the view. Or select a spawn point and choose the spawner from its <strong>Trigger spawner</strong> dropdown.</li>
       <li>Checkpoints keep the state of enemies the player has already fought. A full restart resets every enemy.</li>
     </ul>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-03-place-enemy.webp"><img src="../../../assets/workshop-03-place-enemy-960.webp" srcset="../../../assets/workshop-03-place-enemy-960.webp 960w, ../../../assets/workshop-03-place-enemy.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Three enemies placed on the starting island, with the Enemies folder open in the Content browser and the selected spawn point's Trigger spawner and Spawn with key settings in the Inspector" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>Drag enemies from the Enemies folder. The Inspector shows Trigger spawner, Spawn with key and Locked by void.</figcaption>
+    </figure>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-04-spawner.webp"><img src="../../../assets/workshop-04-spawner-960.webp" srcset="../../../assets/workshop-04-spawner-960.webp 960w, ../../../assets/workshop-04-spawner.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="An EnemySpawner selected, showing its green trigger box in the Scene view and its box size in the Inspector" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>An Enemy spawner and its trigger box.</figcaption>
+    </figure>
 
     <h2 id="mechanics">Keys, voids, rifts and grapples</h2>
     <ul>
@@ -124,47 +156,86 @@
     </ul>
     <p>Selected links show as coloured lines in the view, so you can check what connects to what.</p>
 
-    <h2 id="settings">Skybox, music and navigation</h2>
+    <h2 id="settings">Level settings: music, skybox and rank time</h2>
+    <p>Choose <strong>Level settings</strong> in the editor menu bar.</p>
     <ul>
-      <li><strong>Skybox.</strong> Choose one from the Skybox dropdown.</li>
-      <li><strong>Music.</strong> Open <strong>Level settings</strong> from the editor menu, pick a track under <strong>Level music</strong>, or choose <strong>Import music...</strong> to add a WAV, OGG or MP3 file. Imported music ships with your level. The editor is silent; you hear the music when you test.</li>
-      <li><strong>Navigation.</strong> Flying enemies need an AI navigation volume. After you change the level's shape, select the volume and rebuild it in the Navigation Inspector.</li>
+      <li><strong>Level music.</strong> Pick a track, or choose <strong>Import music...</strong> to add a WAV, OGG or MP3 file. Imported music ships with your level. The editor is silent; you hear the music when you test.</li>
+      <li><strong>S rank time.</strong> Finish within this many seconds for an S time rank. A is 25 seconds slower and B is 50 seconds slower.</li>
+      <li><strong>Skybox.</strong> Choose one from the dropdown.</li>
     </ul>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-07-level-settings.webp"><img src="../../../assets/workshop-07-level-settings-960.webp" srcset="../../../assets/workshop-07-level-settings-960.webp 960w, ../../../assets/workshop-07-level-settings.webp 1000w" sizes="(min-width: 1000px) 960px, 100vw" alt="The Level settings window with Level music, Import music, S rank time and Skybox" width="1000" height="563" loading="lazy" decoding="async"></a>
+      <figcaption>Level settings.</figcaption>
+    </figure>
+    <p><strong>Navigation.</strong> Flying enemies need an AI navigation volume. After you change the level's shape, select <strong>AI Navigation Volume</strong> in the Hierarchy and choose <strong>Build Navigation</strong> in the Inspector.</p>
 
     <h2 id="custom">Import your own models and textures</h2>
-    <p>Drop model and texture files into the content browser to import them. Each model becomes a reusable mesh, material and prefab. To change a built-in item, copy it into your own content first. Open a prefab to edit it in the same editor, then choose <strong>Back to level</strong>.</p>
+    <p>Drop model and texture files into the Content browser to import them. Each model becomes a reusable mesh, material and prefab. To change a built-in item, copy it into your own content first. Open a prefab to edit it in the same editor, then choose <strong>Back to level</strong>.</p>
     <p class="warn">Custom scripts are not loaded from Workshop content. Levels can use every built-in game component. For new code, see the <a href="../../../brutalforge/modding/">modding guide</a>.</p>
 
     <h2 id="test">Test the level</h2>
     <ol>
-      <li>Choose <strong>Test level</strong> (or press <code>F5</code>) to play it straight away.</li>
-      <li>Press <code>Esc</code> to pause. In the <strong>Level Editor</strong> panel, choose <strong>Edit level</strong> to go back to the editor where you left off.</li>
+      <li>Choose <strong>Test level</strong> in the menu bar (or press <code>F5</code>) to play it straight away.</li>
+      <li>Press <code>Esc</code> to pause. The <strong>Level Editor</strong> panel on the right has <strong>Edit level</strong>, which takes you back to the editor where you left off.</li>
       <li>Save often with <code>Ctrl</code>+<code>S</code>. If you leave with unsaved changes, the game asks whether to save, discard or cancel.</li>
     </ol>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-09-test-level.webp"><img src="../../../assets/workshop-09-test-level-960.webp" srcset="../../../assets/workshop-09-test-level-960.webp 960w, ../../../assets/workshop-09-test-level.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Playing the level in a test: the enemies placed in the editor stand on the island, with the exit behind them" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>Testing the level. You play it exactly as players will.</figcaption>
+    </figure>
 
     <h2 id="publish">Publish to Steam Workshop</h2>
-    <p>You can publish from the pause menu while testing, or from <strong>My Creations</strong>.</p>
+    <p>You can publish from three places. They all edit the same title, description and thumbnail:</p>
+    <ul>
+      <li>the <strong>Level Editor</strong> panel in the pause menu while testing,</li>
+      <li><strong>Publish settings</strong> in the editor menu bar,</li>
+      <li><strong>Details / Publish</strong> on your level's card in <strong>Custom Levels</strong> (tick <strong>My levels</strong> to show only yours).</li>
+    </ul>
     <ol>
-      <li><strong>Thumbnail.</strong> While testing, find a good view, pause and choose <strong>Take thumbnail</strong>. The game hides the menu and your weapon. Or choose <strong>Choose image</strong> for a PNG or JPEG under 1 MB.</li>
+      <li><strong>Thumbnail.</strong> While testing, find a good view, press <code>Esc</code> and choose <strong>Take thumbnail</strong>. The game hides the menu and your weapon. Or choose <strong>Choose image</strong> for a PNG or JPEG under 1 MB.</li>
       <li><strong>Details.</strong> Fill in the title and description. Make the description say what kind of level it is and how hard it is.</li>
+      <li><strong>Save.</strong> Choose <strong>Save</strong> (or <strong>Save details</strong>) before you leave the panel.</li>
       <li><strong>Publish.</strong> Choose <strong>Publish</strong>. When the upload finishes, choose <strong>Steam page</strong> to open your item.</li>
       <li><strong>Visibility.</strong> On the Steam page, set who can see the item. If Steam asks you to accept the Workshop agreement, accept it, or the item stays hidden.</li>
     </ol>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-10-thumbnail.webp"><img src="../../../assets/workshop-10-thumbnail-960.webp" srcset="../../../assets/workshop-10-thumbnail-960.webp 960w, ../../../assets/workshop-10-thumbnail.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="The pause menu while testing, with the Level Editor panel: Edit level, Workshop wiki, a thumbnail just taken, Take thumbnail, Choose image, title, description, change notes, Save and Publish" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>The Level Editor panel in the pause menu, after Take thumbnail.</figcaption>
+    </figure>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-08-publish-settings.webp"><img src="../../../assets/workshop-08-publish-settings-960.webp" srcset="../../../assets/workshop-08-publish-settings-960.webp 960w, ../../../assets/workshop-08-publish-settings.webp 1000w" sizes="(min-width: 1000px) 960px, 100vw" alt="The Publish settings window in the editor with Title, Description, Change notes, Choose image, Save and Publish to Steam Workshop" width="1000" height="563" loading="lazy" decoding="async"></a>
+      <figcaption>Publish settings in the editor.</figcaption>
+    </figure>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-12-level-details.webp"><img src="../../../assets/workshop-12-level-details-960.webp" srcset="../../../assets/workshop-12-level-details-960.webp 960w, ../../../assets/workshop-12-level-details.webp 1440w" sizes="(min-width: 1000px) 960px, 100vw" alt="The Level Details window from Custom Levels with the thumbnail, Choose thumbnail, title, description, change notes, Save details, Publish and Delete local draft" width="1440" height="690" loading="lazy" decoding="async"></a>
+      <figcaption>Details / Publish from the Custom Levels page.</figcaption>
+    </figure>
     <p>Before you publish, play the level through once from start to finish, including the End Level.</p>
 
     <h2 id="update">Update or delete a level</h2>
+    <p>Tick <strong>My levels</strong> on the Custom Levels page to see your drafts and published levels. Each card shows its state: <strong>Local draft</strong>, <strong>Published</strong> or <strong>Pending update</strong>.</p>
+    <figure class="shots shot">
+      <a href="../../../assets/workshop-11-my-levels.webp"><img src="../../../assets/workshop-11-my-levels-960.webp" srcset="../../../assets/workshop-11-my-levels-960.webp 960w, ../../../assets/workshop-11-my-levels.webp 1600w" sizes="(min-width: 1000px) 960px, 100vw" alt="Custom Levels with My levels ticked: a published level marked Pending update and two local drafts, each with Delete, Play, Details / Publish and Edit buttons" width="1600" height="900" loading="lazy" decoding="async"></a>
+      <figcaption>My levels: Play, Details / Publish, Edit and Delete on every card.</figcaption>
+    </figure>
     <ul>
-      <li><strong>Update.</strong> Edit and save your draft. It shows <strong>Pending update</strong>. Add <strong>Change notes</strong> and choose <strong>Push update</strong>. Players get the update automatically.</li>
-      <li><strong>Lost your draft?</strong> Levels you published show an <strong>Edit</strong> button in <strong>Custom Levels</strong>. It downloads the level into a new draft. <strong>My Steam uploads</strong> lists everything you have published.</li>
-      <li><strong>Delete local draft</strong> removes the files on your PC only. The Workshop item stays.</li>
-      <li><strong>Delete from Steam</strong> removes the Workshop item permanently. Your local draft stays, and publishing it again makes a new item.</li>
+      <li><strong>Update.</strong> Choose <strong>Edit</strong>, change the level and save. The card shows <strong>Pending update</strong>. Open <strong>Details / Publish</strong>, add <strong>Change notes</strong> and choose <strong>Push update</strong>. Players get the update automatically.</li>
+      <li><strong>Lost your draft?</strong> Levels you published but have no draft for show <strong>Download to edit</strong>. It downloads the level into a new draft.</li>
+      <li><strong>Delete</strong> on a draft that was never published removes it from your PC.</li>
+      <li><strong>Delete</strong> on a published level asks what to remove. <strong>Delete only this copy</strong> removes the files on your PC; the Workshop item stays. <strong>Delete from Steam</strong> removes the Workshop item permanently; publishing the draft again makes a new item.</li>
     </ul>
 
     <h2 id="packs">Asset packs</h2>
-    <p>An asset pack shares models, textures and prefabs without a playable level, so it needs no End Level. To use one, install it, select your draft in <strong>My Creations</strong>, then choose <strong>Add to draft</strong>. Its content is copied into your draft, so your level works for players who do not have the pack.</p>
+    <p>An asset pack shares models, textures and prefabs without a playable level, so it needs no End Level. To use one:</p>
+    <ol>
+      <li>Install the pack from Custom Levels.</li>
+      <li>Tick <strong>My levels</strong> and open <strong>Details / Publish</strong> on the draft you want to add it to.</li>
+      <li>Find the pack again and choose <strong>Add to draft</strong>.</li>
+    </ol>
+    <p>Its content is copied into your draft, so your level works for players who do not have the pack.</p>
 
     <h2 id="play">Play community levels</h2>
-    <p>Browse levels in the game under <strong>Workshop &gt; Custom Levels</strong>. Search, sort by votes or date, then choose <strong>Install</strong> and <strong>Play</strong>. You can also subscribe on the <a href="https://steamcommunity.com/app/3386150/workshop/" rel="noopener">Steam Workshop page</a>. Subscribed levels appear in the game.</p>
+    <p>Open <a href="#open">Custom Levels</a> from Level Select. Search by title or author, or sort by <strong>Updated</strong>, <strong>Votes</strong>, <strong>Plays</strong>, <strong>Name</strong> or <strong>Author</strong>. Choose <strong>Install</strong>, then <strong>Play</strong>. Published levels have their own leaderboards. You can also subscribe on the <a href="https://steamcommunity.com/app/3386150/workshop/" rel="noopener">Steam Workshop page</a>. Subscribed levels appear in the game.</p>
 
     <h2 id="help">Get help</h2>
     <p>Stuck, or found a bug in the editor? Ask in the <a href="https://discord.gg/RXtXguPNsE" rel="noopener">Discord</a>. We also like to see what you are building. Read the latest editor changes in the <a href="../updates/">updates and patch notes</a>.</p>
@@ -190,5 +261,6 @@
       <span class="copy">&copy; 2026 Devious Devs</span>
     </div>
   </footer>
+  <script src="../../../lightbox.js" defer></script>
 </body>
 </html>

@@ -303,6 +303,9 @@ main section { padding: 64px 0; }
 .shots a { display: block; }
 .shots img { border: 2px solid var(--line); width: 100%; height: auto; }
 .shots a { cursor: zoom-in; }
+/* One screenshot with a caption inside a guide (the Workshop wiki). */
+.doc .shot { display: block; max-width: 960px; margin: 18px 0 24px; }
+.doc .shot figcaption { color: var(--paper-dim); font-size: 0.9rem; margin-top: 6px; }
 
 /* Screenshot viewer (lightbox.js) */
 html:has(.lightbox[open]) { overflow: hidden; }
